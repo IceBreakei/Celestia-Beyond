@@ -1,0 +1,69 @@
+component_set = {
+	key = "JACK_HAMMER"
+
+	icon = "GFX_ship_part_jack_hammer"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "TASA_PDC"
+
+	icon = "GFX_ship_part_tasa_pdc"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "HEAVY_FIGHTER_THUNDERHAWK"
+
+	icon = "GFX_ship_part_tasa_thunderhawk"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "LONG_RANGE_BOMBER"
+
+	icon = "GFX_ship_part_tasa_hailfire"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "PHASER_EMPLACEMENT"
+
+	icon = "GFX_ship_part_tasa_superheavy_phaser_emplacement"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "RAILGUN_EMPLACEMENT"
+
+	icon = "GFX_ship_part_tasa_superheavy_railgun_emplacement"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "PULVERIZER_RAILGUN_EMPLACEMENT"
+
+	icon = "GFX_ship_part_tasa_pulverizer"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "STINGER_RAILGUN_EMPLACEMENT"
+
+	icon = "GFX_ship_part_tasa_stinger"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "CHAIN_LIGHTNING_WEAPON"
+
+	icon = "GFX_ship_part_chain_lightning"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "EMP_RYUIKI"
+
+	icon = "GFX_ship_part_emp_pulse"
+	icon_frame = 1
+}

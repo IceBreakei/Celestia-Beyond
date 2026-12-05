@@ -1,0 +1,34 @@
+component_set = {
+	key = "OVERSEERS_ERASURE"
+
+	icon = "GFX_ship_part_overseer_erasure"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "OVERSEERS_ERASURE_X"
+
+	icon = "GFX_ship_part_overseer_erasure"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "OVERSEERS_ERASURE_S"
+
+	icon = "GFX_ship_part_overseer_erasure"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "REACTOR_SYSTEM_GC"
+
+	icon = "GFX_ship_part_reactor_system_gc"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "OVERSEER_SHIELD_SYSTEM"
+
+	icon = "GFX_ship_part_overseer_shield"
+	icon_frame = 1
+}

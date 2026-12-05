@@ -1,0 +1,308 @@
+
+tech_overseer_will = {
+	area = society
+	cost = 4000000
+	tier = 5
+	category = { overseer }
+	prerequisites = { "tech_imaginary_weapon" }
+	weight = 1 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}
+
+tech_sword_of_radiance = {
+	area = society
+	cost = @dfn_k6cost3
+	tier = 5
+	category = { overseer }
+	prerequisites = { "tech_overseer_will" }
+	weight = 2 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}
+
+tech_goddess_defense_system = {
+	area = society
+	cost = @dfn_k6cost3
+	tier = 5
+	category = { overseer }
+	prerequisites = { "tech_overseer_will" }
+	weight = 2 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}
+
+tech_overseer_production = {
+	area = society
+	cost = @dfn_k6cost2
+	tier = 5
+	category = { overseer }
+	prerequisites = { "tech_overseer_will" }
+	weight = 5 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}
+
+tech_k6_production = {
+	area = engineering
+	cost = @dfn_k6cost1
+	tier = 5
+	category = { industry }
+	prerequisites = { "tech_overseer_will" }
+	weight = 5 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}
+
+tech_anti_divinity_armarment_small = {
+	area = physics
+	cost = @dfn_k6cost1
+	tier = 5
+	category = { overseer }
+	prerequisites = { "tech_overseer_will" }
+	weight = 1 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}
+
+tech_anti_divinity_armarment_large = {
+	area = physics
+	cost = @dfn_k6cost2
+	tier = 5
+	category = { overseer }
+	prerequisites = { "tech_anti_divinity_armarment_small" }
+	weight = 1 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_core
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_lake_of_knowledge
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_thaumiel
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_nehemoth
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_asmodeus
+		}
+	}
+}

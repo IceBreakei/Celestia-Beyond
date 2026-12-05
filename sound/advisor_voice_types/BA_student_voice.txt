@@ -1,0 +1,98 @@
+Hina = {
+	name = "SETTINGS_VOICE_TYPE_Hina"
+    icon = "gfx/interface/icons/advisor/Hina.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Siroko = {
+	name = "SETTINGS_VOICE_TYPE_Siroko"
+    icon = "gfx/interface/icons/advisor/Siroko.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Azusa = {
+	name = "SETTINGS_VOICE_TYPE_Azusa"
+    icon = "gfx/interface/icons/advisor/Azusa.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Iori = {
+	name = "SETTINGS_VOICE_TYPE_Iori"
+    icon = "gfx/interface/icons/advisor/Iori.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Hifumi = {
+	name = "SETTINGS_VOICE_TYPE_Hifumi"
+    icon = "gfx/interface/icons/advisor/Hifumi.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Hoshino = {
+	name = "SETTINGS_VOICE_TYPE_Hoshino"
+    icon = "gfx/interface/icons/advisor/Hoshino.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Izuna = {
+	name = "SETTINGS_VOICE_TYPE_Izuna"
+    icon = "gfx/interface/icons/advisor/Izuna.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Chise = {
+	name = "SETTINGS_VOICE_TYPE_Chise"
+    icon = "gfx/interface/icons/advisor/Chise.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Nonomi = {
+	name = "SETTINGS_VOICE_TYPE_Nonomi"
+    icon = "gfx/interface/icons/advisor/Nonomi.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Marie = {
+	name = "SETTINGS_VOICE_TYPE_Marie"
+    icon = "gfx/interface/icons/advisor/Marie.dds"
+	
+	weight = {
+		base = 0
+	}
+}
+
+Aris = {
+	name = "SETTINGS_VOICE_TYPE_Aris"
+    icon = "gfx/interface/icons/advisor/Aris.dds"
+	
+	weight = {
+		base = 0
+	}
+}

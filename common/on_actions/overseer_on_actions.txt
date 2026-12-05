@@ -1,0 +1,40 @@
+on_game_start = {
+     events = { quasarmod_utility.1 }
+
+}
+
+on_ship_built = {
+     events = { quasarmod_utility.2 }
+
+}
+
+on_monthly_pulse_country = {
+     events = {
+          # quasarmod_utility.3 - Optimized code, buildings now check for modifier which is cleared on planet ownership change, no longer need to check for/remove flag
+     }
+}
+
+on_destroy_planet_with_QSC_ENDSINGER = {
+     events = {
+          qsc_endsinger.1
+          quasarmod_utility.10
+     }
+}
+
+#Done yearly to help mitigate lag
+on_yearly_pulse_country = {
+     events = { quasarmod_utility.9 }
+}
+
+on_ship_disabled = {
+     events = {
+          quasarmod_utility.7
+          quasarmod_utility.8
+     }
+}
+
+on_press_begin = {
+     events = {
+          quasarmod_utility.12
+     }
+}

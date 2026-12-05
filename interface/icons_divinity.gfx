@@ -1,0 +1,151 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ship_part_twin_imaginary"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_twin_imaginary.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_twin_imaginary_t"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_t_twin_imaginary.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_twin_imaginary_x"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_x_twin_imaginary.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_shield_imaginary"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_imaginary_shield.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_celestial_reactor"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_celestial_reactor.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_singularity_torpedo"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_singularity_torpedo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_imaginary_missile_launcher"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_imaginary_missile_launcher.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_imaginary_missile"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_imaginary_missile.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_jack_hammer"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_jack_hammer.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_pdc"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_tasa_pdc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_eternium_afterburner"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_eternium_afterburner.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_epf_thunderhawk"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_strike_craft_scout_epf.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_epf_hailfire"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_strike_craft_bomber_epf.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_thunderhawk"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_strike_craft_scout_tasa.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_hailfire"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_strike_craft_bomber_tasa.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_superheavy_phaser_emplacement"
+		texturefile = "gfx/interface/icons/ship_parts/superheavy_phaser_emplacement.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_superheavy_railgun_emplacement"
+		texturefile = "gfx/interface/icons/ship_parts/superheavy_railgun_emplacement.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_stinger"
+		texturefile = "gfx/interface/icons/ship_parts/stinger_light_railgun.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_tasa_pulverizer"
+		texturefile = "gfx/interface/icons/ship_parts/heavy_railgun_pulverizer.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_overseer_fury"
+		texturefile = "gfx/interface/icons/ship_parts/forbiddin_overseers_will.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ap_overseer_will_heavens_citadal"
+		texturefile = "gfx/interface/icons/ascension_perks/ap_overseer_will_heavens_citadal.dds"
+		alwaystransparent = yes
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_overseer_erasure"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_erasure.dds"
+		alwaystransparent = yes
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_overseer_shield"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_overseer_shield.dds"
+		alwaystransparent = yes
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_reactor_system_gc"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_reactor_system_gc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_reactor_system_gc"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_reactor_system_gc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_quasarcraft_0_build_icon"
+		texturefile = "gfx/interface/icons/technologies/quasarcraft_0.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_war_system_gc_0_build_icon"
+		texturefile = "gfx/interface/icons/technologies/gravacraft_0.dds"
+	}
+
+	spriteType = {
+		name = "GFX_ship_part_chain_lightning"
+		texturefile = "gfx/interface/icons/ship_parts/crylectro_emplacement.dds"
+	}
+
+		spriteType = {
+		name = "GFX_ship_part_emp_pulse"
+		texturefile = "gfx/interface/icons/ship_parts/ship_part_emp.dds"
+	}
+}
+
+

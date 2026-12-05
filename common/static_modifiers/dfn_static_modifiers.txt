@@ -1,0 +1,15 @@
+emp_ryuiki_domain = {
+	ship_fire_rate_mult = -10
+	ship_shield_regen_add_perc = -10
+	ship_speed_mult = -100
+	ship_weapon_damage = -10
+	ship_disengage_chance_mult = -10
+	ship_evasion_mult = -10
+	ship_emergency_ftl_mult = 100
+	ship_windup_mult = 1000
+	ship_winddown_mult = 1000
+	ship_speed_reduction = 1000
+	ship_base_speed_mult = -100
+	ship_tracking_mult = -100
+	# ship_shield_mult = -10
+}

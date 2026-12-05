@@ -1,0 +1,71 @@
+﻿l_english:
+
+# This file handles general loc such as ascension perks, technologies, edicts, modifiers or tooltips
+
+
+ ##########
+ # Edicts #
+ ##########
+
+ edict_qsc_quasarcraft_controls: "Citadel Control Panel"
+ edict_qsc_quasarcraft_controls_desc: "This Edict allows you to access the Citadels's §MCitadel§! functions without having to fire the weapon. Useful for using the §BM.I.F.S.§!"
+ edict_qsc_quasarcraft_mifs: "§BJudgement: Multi-Instance Fire Support§!"
+ edict_qsc_quasarcraft_mifs_desc: "Opens the Citadel's §BM.I.F.S.§! Menu directly."
+ edict_qsc_quasarcraft_power: "§GCitadel: Power Level Controls§!"
+ edict_qsc_quasarcraft_power_desc: "Opens the §MCitadel's§! power level control panel, allowing you to directly change the power of the Citadel without firing."
+
+ #############
+ # Modifiers #
+ #############
+
+ # Ships - Half of this loc is here purely so intellij stops shouting at me lol
+ mod_shipsize_quasarmod_quasarcraft_build_speed_mult: "$quasarmod_quasarcraft$ Build Speed"
+ mod_shipsize_quasarmod_quasarcraft_hull_mult: "$quasarmod_quasarcraft$ Hull Points"
+ mod_shipsize_quasarmod_quasarcraft_hull_add: "$mod_shipsize_quasarmod_quasarcraft_hull_mult$"
+ mod_shipsize_quasarmod_quasarcraft_evasion_mult: "$quasarmod_quasarcraft$ Evasion"
+ mod_shipsize_quasarmod_quasarcraft_disengage_chance_mult: "$quasarmod_quasarcraft$ Disengage Chance"
+ mod_shipsize_quasarmod_quasarcraft_tracking_mult: "$quasarmod_quasarcraft$ Tracking"
+
+ mod_shipsize_quasarcraft_wormhole_build_speed_mult: "$quasarcraft_wormhole$ Build Speed"
+ mod_shipsize_quasarcraft_wormhole_hull_mult: "$quasarcraft_wormhole$ Hull Points"
+ mod_shipsize_quasarcraft_wormhole_hull_add: "$mod_shipsize_quasarcraft_wormhole_hull_mult$"
+ mod_shipsize_quasarcraft_wormhole_evasion_mult: "$quasarcraft_wormhole$ Evasion"
+ mod_shipsize_quasarcraft_wormhole_disengage_chance_mult: "$quasarcraft_wormhole$ Disengage Chance"
+ mod_shipsize_quasarcraft_wormhole_tracking_mult: "$quasarcraft_wormhole$ Tracking"
+
+ # General Modifiers
+ quasarmod_qsc_destroyed_nearby: "Irradiated by Quasarcraft Destruction"
+ quasarmod_qsc_destroyed_nearby_desc: "The destruction of a Quasarcraft in the immediate proximity of [from.GetName] has bathed the planet with incredible amounts of radiation, it's a miracle that this planet is still capable of supporting life."
+
+ quasarmod_qsc_destroyed_nearby_2: "Irradiated by Quasarcraft Destruction"
+ quasarmod_qsc_destroyed_nearby_2_desc: "The destruction of a nearby Quasarcraft has bathed the planet with radiation, leading to massive damage to the environment of [from.GetName]."
+
+ quasarmod_lost_quasarcraft: "Lost a Quasarcraft"
+ quasarmod_lost_quasarcraft_desc: "A Quasarcraft owned by this empire was destroyed, causing a disaster spanning multiple systems. The damage caused by such an incident has caused the capabilities of the empire to be called into question."
+
+ building_overseers_rule: "Overseer's Rule"
+ building_overseers_rule_desc: "The Overseers unique space for her and her most trusted aids."
+
+ job_overseer: "Overseer"
+ job_overseer_plural: "Overseer"
+ job_overseer_desc: "The overseer is small"
+ job_overseer_effect_desc: "Shes cute - quote - Katja"
+
+job_faw_head_researcher: "Leading Researcher"
+
+giga_gc_systemcraft_cap: "Celestial Gravacraft"
+quasarmod_quasarcraft_cap: "Heaven's Citadel"
+
+trait_dfn_overseer: "Overseer"
+trait_dfn_overseer_desc: "Abstolute Ruler of Divine Federation"
+trait_dfn_overseer_custom_tooltip: "§YCounc2l Effects§!: The Overseer of the Divine Federation. Only available to absolute ruler of the §HDivine Federation§!."
+
+trait_dfn_warhero: "War Hero"
+trait_dfn_warhero_desc: "Hero of the Federation, often granted to Future-At-War Canadites"
+trait_dfn_warcriminal: "War Criminal"
+trait_dfn_warcriminal_desc: "A War Hero title often granted to Paragon Executioner Candadites because of their nature"
+trait_dfn_warcriminal_tooltip:0 "§YMass Destruction§!\n- Bombardment Damage: +50%\n- Kill Pop Chance: +400%\n- Collateral Damage: +50%\n- Army Transport Damage: +50%\n- Morale: +30%"
+
+trait_dfn_celestial_admiral: "Celestial Admiral"
+trait_dfn_celestial_admiral_desc: "A Celestial Admiral is the highest rank one could achieve in the federation!"
+

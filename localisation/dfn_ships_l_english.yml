@@ -1,0 +1,23 @@
+﻿l_english:
+ dfn_titan: "Pulse Dominion"
+ dfn_titan_plural: "Pulse Dominions"
+ NAME_Ryoiki: "Pulse Dominion"
+ dfn_titan_Desc: "EMP Ryōiki!"
+
+ DFN_TITAN_BOW:   "Lockdown Sector"
+ DFN_TITAN_MID:   "EMP Sector"
+ DFN_TITAN_STERN: "Insurance Sector"
+
+ dfn_emp_area: "Pulse Domain"
+ dfn_emp_area_desc: "All ships will be disabled for some time after being struck by the Pulse Domain."
+
+
+#  dfn_custom_titan: "Divine Federation Titan"
+#  dfn_custom_titan_desc: "A custom‑built titan class warship of the Divine Federation, featuring a planet‑killer bow, devastating torpedo mid‑section, and an array of point‑defence rear batteries."
+
+#  DFN_TITAN_BOW_NAME: "Titan Bow Section"
+#  DFN_TITAN_BOW_DESC: "The System Lock-Down."
+#  DFN_TITAN_MID_NAME: "Titan Mid Section"
+#  DFN_TITAN_MID_DESC: "Fleet Disabilier."
+#  DFN_TITAN_STERN_NAME: "Titan Stern Section"
+#  DFN_TITAN_STERN_DESC: "Insurance against missiles and small craft."

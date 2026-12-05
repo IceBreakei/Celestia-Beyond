@@ -1,0 +1,141 @@
+building_ovs_essence = {
+	base_buildtime = 10000
+	category = unity
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		owner = {
+			is_ai = no
+		}
+	}
+
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			AND = {
+				exists = owner
+				owner = {
+					is_ai = yes
+				}
+				has_any_industry_district = no
+			}
+		}
+	}
+
+	empire_limit = {
+		base = 1
+		modifier = {
+			add = 1
+			has_technology = tech_overseer_production
+		}
+		modifier = {
+			add = 1
+			has_technology = tech_sword_of_radiance
+		}
+		modifier = {
+			add = 1
+			has_technology = tech_goddess_defense_system
+		}
+	}
+
+	allow = {
+		has_major_upgraded_capital = yes
+	}
+
+	prerequisites = {
+		tech_overseer_will
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			co_quartz = 100000
+			co_eternium = 30000
+			minerals = 1000000
+			alloys = 50000
+			co_alternium = 1000
+			co_shadow = 2000
+			influence = 500
+		}
+		upkeep = {
+			co_alternium = 10
+			influence = 1
+		}
+		produces = {
+			ovs_essence = 50
+			unity = 10000
+			energy = 1000000
+		}
+	}
+}
+
+
+building_overseers_rule = {
+	base_buildtime = 720
+	category = government
+	icon = gfx/interface/icons/buildings/building_overseers_rule.dds
+	empire_limit = {
+		base = 1
+	}
+	# allow = {
+	# 		has_capital = yes
+	# 		OR = {
+	# 			is_capital = yes
+	# 			has_upgraded_capital = yes
+	# 			has_major_upgraded_capital = yes
+	# 		}
+	# }
+	potential = {
+		exists = owner
+		owner = {
+			OR = {
+				has_civic = civic_tasa
+				has_origin = origin_divine_federation
+			}
+		}
+		is_capital = yes
+	}
+	prerequisites = {
+		tech_overseer_will
+	}
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = 1000000
+			alloys = 1000000
+			co_quartz = 200000
+		}
+		upkeep = {
+			energy = 10
+			co_eternium = 2
+		}
+		produces = {
+			co_alternium = 1
+		}
+	}
+	planet_modifier = {
+		planet_crime_add = -50
+		planet_stability_add = 15
+		job_overseer_add = 1
+	}
+	country_modifier = {
+		ship_fire_rate_mult = 0.5
+		naval_cap_add = 1000
+		planet_jobs_produces_mult = 0.5
+	}
+	# triggered_planet_modifier = {
+	# 	modifier = {
+	# 		job_overseer_add = 1
+	# 	}
+	# }
+	triggered_desc = {
+		text = job_overseer_effect_desc
+	}
+	flavor = {
+		text = "Overseers Personal Space."
+	}
+}

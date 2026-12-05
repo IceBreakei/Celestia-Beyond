@@ -1,0 +1,166 @@
+###################################
+# PARAGON STRIKE CRAFT /  FIGHTER #
+###################################
+# thunderhawk
+strike_craft_component_template = {
+	key = "HEAVY_PARAGON_FIGHTER_THUNDERHAWK"
+	size = LARGE
+	entity = "bomber_entity"
+
+	weapon_type = point_defence
+	projectile_gfx = "strike_craft_laser_3"
+
+	power = @power4
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 150
+		}
+		upkeep = {
+			energy = 100
+		}
+	}
+
+	count = 20
+	regeneration_per_day = 0.4
+	launch_time = 1
+
+	damage = { min = 40 max = 50 }
+	cooldown = 2.3
+	range = 20
+	engagement_range = 400
+	accuracy = 1.2
+	tracking = 1.2
+
+	health = 80
+	armor = 40
+	shield = 200
+	evasion = 0.95
+
+	speed = 1100
+	rotation_speed = 0.95
+	acceleration = 3
+
+	shield_penetration = 2.5
+	shield_damage = 2.0
+	armor_damage = 2.0
+	hull_damage = 2.5
+
+	military_power_multiplier = 2.0
+
+	ship_behavior = "fighters_behavior"
+
+	icon = "GFX_ship_part_epf_thunderhawk"
+	icon_frame = 1
+	component_set = "HEAVY_PARAGON_FIGHTER_THUNDERHAWK"
+	prerequisites = { "tech_strike_craft_scout_epf" }
+	# upgrades_to = "STRIKE_CRAFT_SKRAND"
+
+	tags = { weapon_type_strike_craft }
+	point_defence_targets = {
+		"strike_craft" "corvette" "frigate" "destroyer" "cruiser" "battleship" "titan" "colossus" "transport" "science" "constructor" "starbase" "juggernaut" "crisis_corvette" "crisis_destroyer" "crisis_cruiser" "crisis_battleship" "offspring_corvette" "offspring_cruiser" "offspring_battleship"
+	}
+	target_weights = {
+		strike_craft = 5
+		corvette = 3
+		frigate = 3
+		destroyer = 3
+		cruiser = 4
+		battleship = 4
+		titan = 4
+		colossus = 4
+		transport = 1
+		science = 1
+		constructor = 1
+		starbase = 1
+		juggernaut = 1
+		crisis_corvette = 3
+		crisis_destroyer = 4
+		crisis_cruiser = 4
+		crisis_battleship = 4
+		offspring_corvette = 3
+		offspring_cruiser = 4
+		offspring_battleship = 4
+	}
+}
+
+strike_craft_component_template = {
+	key = "EPF_LONG_RANGE_BOMBER"
+	size = LARGE
+	entity = "bomber_entity"
+
+	weapon_type = point_defence
+	projectile_gfx = "eternium_warhead"
+
+	power = @power4
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 150
+		}
+		upkeep = {
+			energy = 100
+		}
+	}
+
+	count = 20
+	regeneration_per_day = 0.4
+	launch_time = 1
+
+	damage = { min = 200 max = 210 }
+	cooldown = 10
+	range = 8
+	engagement_range = 350
+	accuracy = 1.00
+	tracking = 1.00
+
+	health = 70
+	armor = 15
+	shield = 140
+	evasion = 0.9
+
+	speed = 1000
+	rotation_speed = 0.8
+	acceleration = 2.6
+
+	shield_penetration = 2.0
+	shield_damage = 3.5
+	armor_damage = 3.5
+	hull_damage = 2.0
+
+	military_power_multiplier = 2.0
+
+	ship_behavior = "bombers_behavior"
+
+	icon = "GFX_ship_part_epf_hailfire"
+	icon_frame = 1
+	component_set = "EPF_LONG_RANGE_BOMBER"
+	prerequisites = { "tech_strike_craft_bomber_epf" }
+	# upgrades_to = "STRIKE_CRAFT_SKRAND"
+
+	tags = { weapon_type_strike_craft }
+	point_defence_targets = {
+		"corvette" "frigate" "destroyer" "cruiser" "battleship" "titan" "colossus" "transport" "science" "constructor" "starbase" "juggernaut" "crisis_corvette" "crisis_destroyer" "crisis_cruiser" "crisis_battleship" "offspring_corvette" "offspring_cruiser" "offspring_battleship"
+	}
+	target_weights = {
+		corvette = 3
+		frigate = 3
+		destroyer = 3
+		cruiser = 4
+		battleship = 5
+		titan = 5
+		colossus = 4
+		transport = 1
+		science = 1
+		constructor = 1
+		starbase = 1
+		juggernaut = 1
+		crisis_corvette = 3
+		crisis_destroyer = 4
+		crisis_cruiser = 4
+		crisis_battleship = 4
+		offspring_corvette = 3
+		offspring_cruiser = 4
+		offspring_battleship = 4
+	}
+}

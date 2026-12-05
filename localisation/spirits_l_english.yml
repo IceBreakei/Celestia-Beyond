@@ -1,0 +1,369 @@
+﻿l_english:
+
+# species and portraits
+
+SPIRIT: "Spirit"
+
+ # Trait Spirits
+trait_spirits: "Spirit Physiology"
+trait_spirits_desc: "§LSend Help§!\n"
+
+ # Trait angels
+trait_angels: "Angel Physiology"
+trait_angels_desc: "§LSend Help§!\n"
+
+# trait Tactical Air Shock Army
+trait_tasa: "TASA"
+trait_tasa_desc: "§LSend Help§!\n"
+
+trait_tactical_air_shock_army: "Tactical Air Shock Army"
+trait_tactical_air_shock_army_desc: "§LSend Help§!\n"
+
+tech_tactical_air_shock_army: "Tactical Air Shock Army"
+tech_tactical_air_shock_army_desc: "§LSend Help§!\n"
+
+ # Trait PARAGON
+trait_epf: "PARAGON"
+trait_epf_desc: "§LSend Help§!\n"
+
+ # Trait Seraph
+trait_hadron_kings: "Hadron King"
+trait_hadron_kings_desc: "§LSend Help§!\n"
+
+# trait hadrons
+trait_seraph: "Seraphim"
+trait_seraph_desc: "§LSend Help§!\n"
+
+ # Trait Spirit Queens
+trait_spirit_queen: "Spirit Queen"
+trait_spirit_queen_desc: "§LSend Help§!\n"
+
+# trait tdolls
+trait_tdolls: "Tactical Dolls"
+trait_tdolls_desc: "§LSend Help§!\n"
+
+# trait tdolls
+trait_adolls: "Autonomous Dolls"
+trait_adolls_desc: "§LSend Help§!\n"
+
+# fucking armies
+spirit_paragon_assault_army: "Elite Paragon Force Army"
+spirit_paragon_assault_army_desc: "§LSpirits geared by with PARAGON gear§!\n"
+
+spirit_tasa_assault_army: "Tactical Air Shock Army"
+spirit_tasa_assault_army_desc: "§LSpirits geared by with TASA gear§!\n"
+
+spirit_tasa_clone_army: "Quick Response Tactical Air Shock Army"
+spirit_tasa_clone_army_desc: "Cheap TASA geared Spirits§!\n"
+
+spirit_epf_clone_army: "Quick Respose PARAGON Reinforced Army"
+spirit_epf_clone_army_desc: "§LCheap PARAGON geared Spirits§!\n"
+
+spirit_tasa_gene_warrior_army: "Wing'd Tactical Air Shock Army"
+spirit_tasa_gene_warrior_army_desc: "§LElite TASA squad comprised of MithrilWings and OrichalciumWings§!\n"
+
+spirit_epf_gene_warrior_army: "Eternium Reinforced Elite PARAGON Army"
+spirit_epf_gene_warrior_army_desc: "§LEternium Upgraded and Reinforced PARAGON geared Spirits§!\n"
+
+spirit_epf_gene_warrior_army: "Eternium Reinforced Elite PARAGON Army"
+spirit_epf_gene_warrior_army_desc: "§LEternium Upgraded and Reinforced PARAGON geared Spirits§!\n"
+
+#leader shit
+awing_xenomorph_army: "AdamantiumWing"
+awing_xenomorph_army_desc: "§LThe power of a AdamantiumWing, a Founding spirit steps into combat themselves!§!\n"
+
+commander_spirit_queen: "A Queen's Rule"
+commander_spirit_queen_desc: "§LThe queen has stepped up to command the fleet herself.§!\n"
+
+#checks
+trait_spirit_check: "Spirit"
+trait_spirit_check_desc: "§LSpirit Species, you 1% need this if you are going Spirits or Angels§!\n"
+
+#etc
+trait_spirit_reproduction: "Modernized Spirits"
+trait_spirit_reproduction_desc: "§Lsend help§!\n"
+
+trait_spirit_ancient: "Precursor Spirits"
+trait_spirit_ancient_desc: "§Lsend help§!\n"
+
+trait_spirit_arch: "Arch-Spirits"
+trait_spirit_arch_desc: "§Lsend help§!\n"
+
+#civics
+civic_tasa: "Future-At-War"
+civic_tasa_desc: "§Lsend help§!\n"
+
+civic_epf: "PARAGON"
+civic_epf_desc: "§Lsend help§!\n"
+
+civic_aperture: "Aperture Industries"
+civic_aperture_desc: "§Lsend help§!\n"
+
+civic_core: "Celestial Core - Qliphoth"
+civic_core_desc: "§Lsend help§!\n"
+
+civic_lake_of_knowledge: "Celestial Core - Gha'agsheblah"
+civic_lake_of_knowledge_desc: "§Lsend help (Lake Of Knowledge)§!\n"
+
+civic_thaumiel: "Celestial Core - Thaumiel"
+civic_thaumiel_desc: "§Lsend help (Sea of Constructs)§!\n"
+
+civic_nehemoth: "Celestial Core - Nehemoth"
+civic_nehemoth_desc: "§Lsend help (Immortality is the Foundation)§!\n"
+
+civic_asmodeus: "Celestial Core - Asmodeus"
+civic_asmodeus_desc: "§Lsend help (Tyrant of the Federation)§!\n"
+
+#origin
+
+origin_divine_federation: "Divinity"
+origin_divine_federation_desc: "§Lsend help§!\n"
+
+#
+
+ssb_eden_system_initializer_NAME: "Eden"
+ssb_eden_system_initializer_DESC: "Eden"
+
+#auth
+auth_divinity: "Founder"
+auth_divinity_desc: "§Lsend help§!\n"
+
+gov_divinity: "Technocracy Dictatorship"
+gov_divinity_desc: "§Lsend help§!\n"
+
+RT_OVERSEER_FEMALE_SPIRIT: "Founder"
+RT_OVERSEER_FEMALE_SPIRIT_desc: "§Lsend help§!\n"
+
+RT_OVERSEER_SPIRIT: "Founder"
+RT_OVERSEER_SPIRIT_desc: "§Lsend help§!\n"
+
+
+
+#omega
+trait_omega_yes: "Omega's Luck"
+trait_omega_yes_desc: "§LThis is all omega's luck btw§!\n"
+
+trait_its_a_challenge_good_luck: "Omega's Challenge"
+trait_its_a_challenge_good_luck_desc: "§LI dare you§!\n"
+
+#Weapons
+K5_T_IMAGINARY_LASER_1: "Imaginary Superturret"
+K5_T_IMAGINARY_LASER_1_desc: "§LA powerful twin barrel hitscan weapon designed for capital ships and stations primarily.§!\n"
+
+K5_T_IMAGINARY_LASER_2: "Imaginary Superturret"
+K5_T_IMAGINARY_LASER_2_desc: "§LA powerful twin barrel hitscan weapon designed for capital ships and stations primarily.§!\n"
+
+IMAGINARY_WPN: "Imaginary Superturret"
+IMAGINARY_WPN_DESC: "§LThe Mighty Twin Barrel Main Anti-Material weapon of the Divine Federation that uses the fundimentals of imaginary space to cause damage down at a subatomic scale.§!\n"
+
+IMAGINARY_WPN_L: "Imaginary Superturret"
+IMAGINARY_WPN_L_DESC: "§LThe Mighty Twin Barrel Main Anti-Material weapon of the Divine Federation that uses the fundimentals of imaginary space to cause damage down at a subatomic scale.§!\n"
+
+IMAGINARY_X: "Imaginary Superturret"
+IMAGINARY_WPN_DESC: "§LThe Mighty Twin Barrel Main Anti-Material weapon of the Divine Federation that uses the fundimentals of imaginary space to cause damage down at a subatomic scale.§!\n"
+
+IMAGINARY_T: "Imaginary Superturret"
+IMAGINARY_WPN_DESC: "§LThe Mighty Main Anti-Material weapon of the Divine Federation that uses the fundimentals of imaginary space to cause damage down at a subatomic scale.§!\n"
+#
+K5_X_IMAGINARY_LASER_1: "Imaginary Superturret"
+K5_X_IMAGINARY_LASER_1_DESC: "§LA powerful twin barrel hitscan weapon designed for capital ships and stations primarily.§!\n"
+
+K5_X_IMAGINARY_LASER_2: "Imaginary Superturret"
+K5_X_IMAGINARY_LASER_2_DESC: "§LA powerful twin barrel hitscan weapon designed for capital ships and stations primarily.§!\n"
+
+#
+K5_L_IMAGINARY_LASER: "Imaginary Superturret"
+K5_L_IMAGINARY_LASER_1_DESC: "§LA powerful twin barrel hitscan weapon designed for capital ships and stations primarily.§!\n"
+
+#
+
+IMAGINARY_TORPEDO: "Imaginary Torpedo"
+IMAGINARY_TORPEDO_DESC: "§LTorpedos made to explode with a force of a artificial self destructing singularity.§!\n"
+
+IMAGINARY_MISSILE_S: "Imaginary Missile"
+IMAGINARY_MISSILE_S_DESC: "§LTorpedos made to explode with a force of a artificial self destructing singularity.§!\n"
+
+IMAGINARY_MISSILE_M: "Imaginary Missiles"
+IMAGINARY_MISSILE_M_DESC: "§LTorpedos made to explode with a force of a artificial self destructing singularity.§!\n"
+
+#tech
+
+tech_imaginary_weapon: "Imaginary Weaponary"
+tech_imaginary_weapon_desc: "§LUnlocks Imaginary Technology + Primary Weapon Systems of the Divine Federation§!\n"
+
+tech_imaginary_laser_t: "Conceptual Imaginary Laser"
+tech_imaginary_laser_t_desc: "§LPrimary Weapon Systems of the Divine Federation§!\n"
+
+tech_imaginary_laser_x: "Conceptual Imaginary Laser"
+tech_imaginary_laser_x_desc: "§LPrimary Weapon Systems of the Divine Federation§!\n"
+
+tech_imaginary_shield: "Imaginary Barrier"
+tech_imaginary_shield_desc: "§LPrimary Barrier Systems of the Divine Federation§!\n"
+
+tech_celestial_reactor: "Celestial Reactors"
+tech_celestial_reactor_desc: "§LThis is supposed to be a main ship reactor and Eternium reactor goes here.§!\n"
+
+tech_singularity_missiles_unlock: "Unlocks Imaginary Explosives!"
+tech_singularity_missiles_unlock_desc: "§LGet your fucking singularity missiles and torpedos here!§!\n"
+
+# future at war tech
+
+tech_jack_hammer: "Anti-Capital Jack Hammer"
+tech_jack_hammer_desc: "§LStream of constant explosive laser bolts.§!\n"
+
+tech_pdc: "Point Defense Cannon [PDC]"
+tech_pdc_desc: "§LStanderd Future-At-War Point Defense System§!\n"
+
+tech_strike_craft_scout_tasa: "Thunderhawk Heavy Fighter"
+tech_strike_craft_scout_tasa_desc: "§LThe Thunderhawk is a class of heavy fighters manufactured by Future-At-War - the leading starship manufacturing division of Hexiron.\n\nIn large squadrons, their pair of powerful railguns enable them to tear through just about any ship hull with ease, including supercapital ship classes. Additionally, it has a Nuclear warhead that grants them a one-time boost in firepower.§!\n"
+
+tech_strike_craft_bomber_tasa: "Hailfire Long Range Bomber"
+tech_strike_craft_bomber_tasa_desc: "§LThe Hailfire is a stealthed atmospheric bomber of Divinity. Piloted by only a crew of two, they are primarily used for short-range, heavy payload strategic bombing runs against enemy ground targets, especially heavily armored vehicles.\n\nAdditionally, they can also deploy nuclear payloads designed to home in on hostile starships in atmosphere, delivering monumental damage.§!\n"
+
+tech_phaser_emplacement: "Superheavy Phaser Emplacement"
+tech_phaser_emplacement_desc: "§LThe PE-289 guardian is the most powerful phaser weapon Future-At-War has ever conceived and built. Based on how they are designed, they are only build on land to deter against enemy tanks and even starships. A single shot from this beast is enough to rip more then 10 tanks to shreds if they are all close enough.§!\n"
+
+tech_railgun_emplacement: "Superheavy 1200mm Railgun Emplacement"
+tech_railgun_emplacement_desc: "§LThe Guardian railgun is a combined anti-capital ship/anti-structure weapons system. Similar to a coilgun, this weapon uses strong electric currents to fire solid projectiles at unimaginable speeds. as one of the most menacing weapons of Divinity, they are mainly mounted on Supercapital class vessels, Especially the A-196 Apocalypse and the A-216 Aftermath, designed to assist in full scale alliance battles.\n\nThey are also able to be used as stationary ground turrets for static defensive measures.§!\n"
+
+tech_light_railgun: "Light Railgun Emplacement"
+tech_light_railgun_desc: "§LThe RE-23 Stinger is a light railgun emplacement that are used on small flying vehicles such as frigates and dropships, and are extremely devastating against unshielded ships, tanks and even infantry. They are also the most commonly used among new capsuleers of Hexiron as they embark on space exploration.§!\n"
+
+tech_heavy_railgun: "Heavy Railgun Emplacement"
+tech_heavy_railgun_desc: "§LThe Pulverizer railgun is a anti sub-capital ship platform designed to take on cruiser-class ships and above. This weapon uses dual confucting rails and strong electric currents to fire solid projectiles at unimaginable speeds.\n\nThey can also be mounted on battleship-class ships and above, and can pack quite a punch, capable of substantially reducing and everything any sub-capital's energy shields with just a few well placed shots.§!\n"
+
+tech_crylectro_lightning: "Heavy Crylectro Emplacement"
+tech_crylectro_lightning_desc: "fires an electro-bolt that bounces off multiple targets."
+
+# paragon executioners tech
+
+tech_eternium_thrusters: "Eternium Afterburners"
+tech_eternium_thrusters_desc: "§LStanderd Paragon Ship Thrusters§!\n"
+
+tech_strike_craft_scout_epf: "Thunderhawk Paragon Heavy Fighter"
+tech_strike_craft_scout_epf_desc: "§LModified Future-At-War Fighter for Paragon§!\n"
+
+tech_strike_craft_bomber_epf: "Hailfire Paragon Long Range Bomber"
+tech_strike_craft_bomber_epf_desc: "§LModified Future-At-War Fighter for Paragon§!\n"
+
+#dfn wpns
+
+K3_S_JACK_HAMMER: "ACE-781 Jack Hammer"
+K3_S_JACK_HAMMER_DESC: "§LThis is a cheap and powerful method to kill ships.§!\n"
+
+K3_M_JACK_HAMMER: "ACE-781 Jack Hammer"
+K3_M_JACK_HAMMER_DESC: "§LThis is a cheap and powerful method to kill ships.§!\n"
+
+K3_L_JACK_HAMMER: "ACE-781 Jack Hammer"
+K3_L_JACK_HAMMER_DESC: "§LThis is a cheap and powerful method to kill ships.§!\n"
+
+JACK_HAMMER: "ACE-781 Jack Hammer"
+JACK_HAMMER_DESC: "§LThis is a cheap and powerful method to kill ships.§!\n"
+
+EMP_RYUIKI: "EMP Ryoiki"
+EMP_RYUIKI_DESC: "Pulse Domain!"
+
+HEAVY_FIGHTER_THUNDERHAWK: "F-39 B Thunderhawk"
+HEAVY_FIGHTER_THUNDERHAWK_DESC: "§LThe Thunderhawk is a class of heavy fighters manufactured by Future-At-War - the leading starship manufacturing division of Hexiron.\n\nIn large squadrons, their pair of powerful railguns enable them to tear through just about any ship hull with ease, including supercapital ship classes. Additionally, it has a Nuclear warhead that grants them a one-time boost in firepower.§!\n"
+
+LONG_RANGE_BOMBER: "B-89 Hailfire"
+LONG_RANGE_BOMBER_DESC: "§LThe Hailfire is a stealthed atmospheric bomber of Divinity. Piloted by only a crew of two, they are primarily used for short-range, heavy payload strategic bombing runs against enemy ground targets, especially heavily armored vehicles.\n\nAdditionally, they can also deploy nuclear payloads designed to home in on hostile starships in atmosphere, delivering monumental damage.§!\n"
+
+PHASER_EMPLACEMENT: "PE-289 Guardian"
+PHASER_EMPLACEMENT_DESC: "§LThe PE-289 guardian is the most powerful phaser weapon Future-At-War has ever conceived and built. Based on how they are designed, they are only build on land to deter against enemy tanks and even starships. A single shot from this beast is enough to rip more then 10 tanks to shreds if they are all close enough.§!\n"
+
+RAILGUN_EMPLACEMENT: "RE-289 Guardian"
+RAILGUN_EMPLACEMENT_DESC: "§LThe Guardian railgun is a combined anti-capital ship/anti-structure weapons system. Similar to a coilgun, this weapon uses strong electric currents to fire solid projectiles at unimaginable speeds. as one of the most menacing weapons of Divinity, they are mainly mounted on Supercapital class vessels, Especially the A-196 Apocalypse and the A-216 Aftermath, designed to assist in full scale alliance battles.\n\nThey are also able to be used as stationary ground turrets for static defensive measures.§!\n"
+
+PULVERIZER_RAILGUN_EMPLACEMENT: "RE-203 Pulverizer"
+PULVERIZER_RAILGUN_EMPLACEMENT_DESC: "§LThe Pulverizer railgun is a anti sub-capital ship platform designed to take on cruiser-class ships and above. This weapon uses dual confucting rails and strong electric currents to fire solid projectiles at unimaginable speeds.\n\nThey can also be mounted on battleship-class ships and above, and can pack quite a punch, capable of substantially reducing and everything any sub-capital's energy shields with just a few well placed shots.§!\n"
+
+STINGER_RAILGUN_EMPLACEMENT: "RE-23 Stinger"
+STINGER_RAILGUN_EMPLACEMENT_DESC: "§LThe RE-23 Stinger is a light railgun emplacement that are used on small flying vehicles such as frigates and dropships, and are extremely devastating against unshielded ships, tanks and even infantry. They are also the most commonly used among new capsuleers of Hexiron as they embark on space exploration.§!\n"
+
+CHAIN_LIGHTNING_WEAPON: "Crylectro Emplacement"
+CHAIN_LIGHTNING_WEAPON_DESC: "§LAAAAAAAAAAAAAAAAAAA.§!\n"
+#dfn PDC
+
+TASA_PDC: "Point Defense Cannon [PDC]"
+TASA_PDC_DESC: "§LStanderd Future-At-War Point Defense System§!\n"
+
+
+# epf wpns
+
+HEAVY_PARAGON_FIGHTER_THUNDERHAWK: "F-39 PB Thunderhawk"
+HEAVY_PARAGON_FIGHTER_THUNDERHAWK_DESC: "§LModified Future-At-War Fighter for Paragon§!\n"
+
+EPF_LONG_RANGE_BOMBER: "B89 P Hailfire"
+EPF_LONG_RANGE_BOMBER_DESC: "§LModified Future-At-War Bomber for Paragon§!\n"
+
+#epf Thrusters
+
+K4_ETERNIUM_AFTERBURNER: "Eternium Afterburners"
+K4_ETERNIUM_AFTERBURNER_DESC: "§LStanderd Paragon Ship Thrusters§!\n"
+
+ETERNIUM_AFTERBURNER: "Eternium Afterburners"
+ETERNIUM_AFTERBURNER_DESC: "§LStanderd Paragon Ship Thrusters§!\n"
+
+
+#Shields
+S_IMAGINARY_SLD: "Imaginary Barrier"
+S_IMAGINARY_SLD_DESC: "§LPrimary Barrier Systems of the Divine Federation§!\n"
+
+M_IMAGINARY_SLD: "Imaginary Barrier"
+M_IMAGINARY_SLD_DESC: "§LPrimary Barrier Systems of the Divine Federation§!\n"
+
+L_IMAGINARY_SLD: "Imaginary Barrier"
+L_IMAGINARY_SLD_DESC: "§LPrimary Barrier Systems of the Divine Federation§!\n"
+
+IMAGINARY_SLD: "Imaginary Barrier"
+IMAGINARY_SLD_DESC: "§LPrimary Barrier Systems of the Divine Federation§!\n"
+
+#Reactors
+
+CELESTIAL_REACTOR: "Celestial Reactor"
+CELESTIAL_REACTOR_DESC: "§LPrimary Energy Systems of the Divine Federation§!\n"
+
+K5_CELESTIAL_REACTOR: "Celestial Reactor"
+K5_CELESTIAL_REACTOR_DESC: "§LPrimary Energy Systems of the Divine Federation§!\n"
+
+
+
+
+# OVERSEERS WILL K6 SHIT
+ap_overseer_will_heavens_citadal: "Overseer's Will"
+ap_overseer_will_heavens_citadal_desc: "§LUnlocks K6 Technology and Heaven's Citadel§!\n"
+
+tech_overseer_will: "Overseer's Will"
+tech_overseer_will_desc: "§LIts Chaos's Will of the Divine Federation. Unlocks K6 Technology and Heavey's Citadel starship.§!\n"
+
+tech_sword_of_radiance: "Sword of Radiance"
+tech_sword_of_radiance_desc: "§LThe overseer grants thee weapons made from her will and essence§!\n"
+
+tech_overseer_production: "Celestial Resource Production"
+tech_overseer_production_desc: "§LThe overseer upgrades every resource production building in Divinity for the economy.§!\n"
+
+tech_goddess_defense_system: "Shield of Radiance"
+tech_goddess_defense_system_desc: "§LThe overseer grants thee defenses made from her will and essence§!\n"
+
+tech_anti_divinity_armarment_small: "Anti-Divinity Armaments"
+tech_anti_divinity_armarment_small_desc: "§LAnti-Divinity Armament Research§!\n"
+
+tech_anti_divinity_armarment_large: "Celestial Anti-Divinity Armaments"
+tech_anti_divinity_armarment_large_desc: "§LOverseer's Anti-Divinity Armament Creation§!\n"
+
+tech_k6_production: "Alternium Resource Production"
+tech_k6_production_desc: "§LThe overseer upgrades every resource production building in Divinity for the economy.§!\n"
+
+
+OVERSEERS_ERASURE: "Requiem"
+OVERSEERS_ERASURE_DESC: "§LRequiem of K6 tech.§!\n"
+
+OVERSEERS_ERASURE_X: "Requiem"
+OVERSEERS_ERASURE_X_DESC: "§LRequiem of K6 tech.§!\n"
+
+OVERSEERS_ERASURE_S: "Requiem"
+OVERSEERS_ERASURE_S_DESC: "§LRequiem of K6 tech.§!\n"
+
+OVERSEER_SHIELD_SYSTEM: "Queen's Shield"
+OVERSEER_SHIELD_SYSTEM_DESC: "§LThe Overseers Will to Live.§!\n"

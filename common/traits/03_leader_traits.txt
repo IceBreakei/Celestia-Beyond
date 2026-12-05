@@ -1,0 +1,219 @@
+trait_dfn_overseer = {
+	cost = 1
+	modification = no
+	councilor_trait = yes
+	starting_ruler_trait = yes
+	show_councilor_modifier = no
+	custom_tooltip = trait_dfn_overseer_custom_tooltip
+	inline_script = {
+		script = trait/icon
+		CLASS = leader
+		ICON = "GFX_leader_trait_glory_seeker"
+		RARITY = paragon
+		COUNCIL = yes
+		TIER = none
+	}
+	leader_class = {
+		commander
+		scientist
+		official
+	}
+	initial = no
+	randomized = no
+	ai_weight = 0
+	# Only available during empire creation if the origin is correct
+	species_potential_add = {
+		exists = owner
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	allowed_origins = {
+		origin_divine_federation
+	}
+	# Optional extra safety for scripted applications
+	valid_for_country = {
+		has_origin = origin_divine_federation
+	}
+	immortal_leaders = yes
+	councilor_modifier = {
+		country_admin_cap_mult = 0.2
+		leader_skill_levels = 2
+		country_base_influence_produces_add = 2
+		country_unity_produces_mult = 0.2
+		edicts_cost_mult = -0.2
+		edict_length_mult = 0.2
+		all_technology_research_speed = 0.1
+		pop_happiness = 0.1
+		army_morale = 0.1
+		country_naval_cap_mult = 0.2
+		country_starbase_capacity_mult = 0.2
+#		envoys_add = 2
+	}
+}
+
+# GFX_leader_trait_maven_of_war
+trait_dfn_warhero = {
+	leader_trait_type = destiny
+	background_icon = GFX_leader_background_destiny_1
+	inline_script = {
+		script = trait/icon
+		CLASS = commander
+		ICON = GFX_leader_trait_glory_seeker
+		RARITY = paragon
+		COUNCIL = no
+		TIER = none
+	}
+	on_gained_effect = {
+		owner = {
+			country_event = {
+				id = timeline.50
+			}
+			# Notify for destiny trait gained
+		}
+	}
+	fleet_modifier = {
+		ship_fire_rate_mult = 0.3
+		ship_weapon_damage = 0.3
+		ship_disengage_chance_mult = 0.15
+		ship_tracking_mult = 0.3
+		ship_accuracy_mult = 0.15
+		army_damage_mult = 1.5
+		ship_speed_mult = 0.2
+		ship_windup_mult = -0.3
+		ship_combat_speed_mult = 0.25
+		ship_disengage_opportunities_add = 1.5
+		ship_cloaking_strength_add = 2.5
+		ship_cloaking_detection_add = 2.5
+		fleet_mia_time_mult = -0.3
+	}
+	leader_potential_add = {
+		has_paragon_dlc = yes
+		has_trait = subclass_commander_admiral
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	leader_class = {
+		commander
+	}
+	selectable_weight = {
+		weight = @dfn_leader_trait_g		# High value to guarantee it shows up
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	allowed_origins = {
+		origin_divine_federation
+	}
+}
+
+trait_dfn_warcriminal = {
+	leader_trait_type = destiny
+	background_icon = GFX_leader_background_destiny_2
+	inline_script = {
+		script = trait/icon
+		CLASS = commander
+		ICON = GFX_leader_trait_maven_of_war
+		RARITY = paragon
+		COUNCIL = no
+		TIER = none
+	}
+	on_gained_effect = {
+		owner = {
+			country_event = {
+				id = timeline.50
+			}
+		}
+	}
+	fleet_modifier = {
+		ship_bombardment_damage = 0.5
+		ship_morale = 0.3
+		bombardment_kill_army_chance_mult = 2.5
+		bombardment_destruction_chance_mult = 1.75
+		army_damage_mult = 2.5
+		bombardment_kill_pop_chance_mult = 5
+		bombardment_devastation_mult = 1.75
+		collateral_damage_mult = 1.5
+		army_transport_damage_mult = 1.5
+		ship_armor_penetration_mult = 0.1
+		ship_combat_speed_mult = 0.5
+		ship_speed_mult = 0.2
+		command_limit_mult = 0.2
+	}
+	army_modifier = {
+	}
+	leader_potential_add = {
+		has_paragon_dlc = yes
+		has_trait = subclass_commander_admiral
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	leader_class = {
+		commander
+	}
+	selectable_weight = {
+		weight = @dfn_leader_trait_g
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	allowed_origins = {
+		origin_divine_federation
+	}
+	custom_tooltip = trait_dfn_warcriminal_tooltip
+}
+
+trait_dfn_celestial_admiral = {
+	leader_trait_type = destiny
+	background_icon = GFX_leader_background_destiny_3
+	inline_script = {
+		script = trait/icon
+		CLASS = commander
+		ICON = GFX_leader_trait_fanatic
+		RARITY = paragon
+		COUNCIL = no
+		TIER = none
+	}
+	on_gained_effect = {
+		owner = {
+			country_event = {
+				id = timeline.50
+			}
+		}
+	}
+	fleet_modifier = {
+		ship_fire_rate_mult = 0.15
+		ship_accuracy_mult = 0.2
+		ship_weapon_damage = 0.25
+		ship_shield_hp_mult = 0.2
+		ship_speed_mult = 0.15
+		ship_windup_mult = -0.2
+		ship_disengage_chance_mult = 0.4
+		ship_evasion_mult = 0.25
+		ship_jumpdrive_cooldown_mult = -0.2
+		ship_emergency_ftl_mult = -0.5
+		fleet_mia_time_mult = -1
+		command_limit_mult = 1
+	}
+	leader_potential_add = {
+		has_paragon_dlc = yes
+		has_trait = subclass_commander_admiral
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	leader_class = {
+		commander
+	}
+	selectable_weight = {
+		weight = @dfn_leader_trait_g
+		owner = {
+			has_origin = origin_divine_federation
+		}
+	}
+	allowed_origins = {
+		origin_divine_federation
+	}
+}

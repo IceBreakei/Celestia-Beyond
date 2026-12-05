@@ -1,0 +1,40 @@
+﻿l_english:
+
+ # O war system
+ requires_standard_o_star_planet_class: "$TRIGGER_FAIL$Must build around an Black Hole."
+
+ war_system_gc_0: "$giga_gc_systemcraft$ Construction Site"
+ war_system_o_0_DESC: "The construction site for a future $giga_gc_systemcraft$, possibly the largest and most powerful vessel ever built in this galaxy."
+ war_system_gc_0_MEGASTRUCTURE_DETAILS: "$giga_list_category_gigastructure$ - $giga_list_category_celestial_warship$\nConverts a §YStar§!, §Y5 Attack Moons§! and §Y4 Behemoth Planetcrafts§! into a §YGravacraft§!\n$giga_list_removes_system_planets$\n§LA gigantic weaponized star system, possessing tremendous amounts of weaponry."
+ war_system_gc_0_CONSTRUCTION_INFO_DELAYED: "$giga_list_additional_data$ - When destroyed the §YGravacraft§! will split into its constituent §Y4 Attack Moons§! and §Y5 Behemoth Planetcrafts§!.\n§RWARNING! AVOID PUTTING HULL-REGENERATION COMPONENTS ON THE SYSTEMCRAFT AS IT IS LIKELY TO CAUSE OVERFLOW AND DELETE THE SHIP!§!"
+
+ war_system_gc_1: "Gravacraft Solar Compressor"
+ war_system_gc_1_DESC: "Two massive gravitocompressors are shrinking down the Gravastar and harvesting its energy in order to power the future Gravacraft's powerful weaponry."
+
+ war_system_gc_2: "Gravacraft Synchronized Planetary Thrusters"
+ war_system_gc_2_DESC: "Powered by the central star, this set of absolutely gigantic thrusters embedded within a large planet and two smaller moons will serve as the Gravacraft's means of propulsion. Do not inhale the exhaust."
+
+ war_system_gc_3: "Gravacraft Lunar Supports"
+ war_system_gc_3_DESC: "Two smaller celestial bodies supporting massive structural trusses on the side of the Gravacraft in order to reinforce its structural integrity even more."
+
+ war_system_gc_4: "Gravacraft Celestial Erasers"
+ war_system_gc_4_DESC: "The Gravacraft's Celestial Erasers consist of two $name_war_planet$s attached to the main structure. The star's colossal energy output allows them to field weapons much more powerful than on a typical Planetcraft. These weapons are capable of obliterating basically anything standing in the way of the Gravacraft."
+
+ war_system_gc_5: "$name_war_system$"
+ war_system_gc_5_DESC: "A completed Gravacraft complete with an Ecumenopolis and a smaller world to house most of its population, which serves as the crew."
+
+
+
+ # Class O Systemcraft
+
+ giga_gc_systemcraft: "Titanic Gravacraft"
+ giga_gc_systemcraft_plural: "$giga_gc_systemcraft$s"
+ systemcraft_ship_o_bowgun_01_key: "Primary Annihilator Lances"
+ systemcraft_ship_o_bow_01_key: "Existence Removal Beams"
+ systemcraft_ship_o_mid_01_key: "Nicoll-Dyson Capacitor Array"
+ systemcraft_ship_o_stern_01_key: "Secondary Armament"
+ systemcraft_ship_o_sternthrusters_01_key: "Grand Celestial Hangars"
+ systemcraft_ship_o_kugel_01_key: "Conceptual Imaginary Protectors"
+
+ REACTOR_SYSTEM_O: "Captive Gravastar"
+ REACTOR_SYSTEM_O_DESC: "A entire Gravastar is held within this gargantuan vessel providing massive levels of power"

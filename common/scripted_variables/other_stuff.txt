@@ -1,0 +1,4 @@
+@dfn_leader_trait = 500
+@dfn_leader_trait_g = 1000
+
+@power4 = 2

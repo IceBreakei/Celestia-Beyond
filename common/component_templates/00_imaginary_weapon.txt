@@ -1,0 +1,454 @@
+#################
+# K5 TECHNOLOGY #
+#################
+
+# TWIN IMAGINARY LASER
+
+weapon_component_template = {
+	key = "K5_L_IMAGINARY_LASER"
+	size = large
+	type = instant
+	prio_projectile = yes
+
+	icon = "GFX_ship_part_twin_imaginary"
+	icon_frame = 1
+	prerequisites = { "tech_imaginary_weapon" } #tempary
+	component_set = "IMAGINARY_WPN_L"
+	projectile_gfx = "imaginary_laser_l"
+	tags = { weapon_type_energy l_slot }
+	upgrades_to = "K5_L_IMAGINARY_LASER"
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 110
+			rare_crystals = 50
+			sr_dark_matter = 100
+		}
+		upkeep = {
+			energy = 100
+		}
+	}
+
+	damage = { min = 10000 max = 20000 }
+	windup = { min = 150 max = 160 }
+	total_fire_time = 200
+	hull_damage = 1.5
+	shield_damage = 6
+	shield_penetration = 15
+	armor_damage = 1.5
+	armor_penetration = 1.5
+	range = 580
+	min_range = 20
+	accuracy = 2.5
+	tracking = 1
+	size_damage_factor = 1.5
+	military_power_multiplier = 2
+	power = -500
+
+	target_weights = {
+		titan = 2
+		battleship = 3
+		cruiser = 2
+		crisis_cruiser = 2
+		offspring_cruiser = 2
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+weapon_component_template = {
+	key = "K5_X_IMAGINARY_LASER_1"
+	size = extra_large
+	type = instant
+	prio_projectile = yes
+
+	icon = "GFX_ship_part_twin_imaginary"
+	icon_frame = 1
+
+	# firing_arc = 300
+	use_ship_kill_target = no
+
+	prerequisites = { "tech_imaginary_weapon" } #tempary
+	component_set = "IMAGINARY_WPN"
+	projectile_gfx = "imaginary_laser_l"
+	tags = { weapon_type_energy weapon_role_artillery x_slot }
+	ai_tag_weight = 0
+	upgrades_to = "K5_X_IMAGINARY_LASER_2"
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 130
+			rare_crystals = 80
+			sr_dark_matter = 120
+		}
+		upkeep = {
+			energy = 110
+		}
+	}
+
+	damage = { min = 20000 max = 30000 }
+	windup = { min = 140 max = 150 }
+	total_fire_time = 180
+	hull_damage = 1.5
+	shield_damage = 6
+	shield_penetration = 15
+	armor_damage = 1.5
+	armor_penetration = 1.5
+	range = 580
+	min_range = 20
+	accuracy = 2.5
+	tracking = 1
+	size_damage_factor = 1.5
+	military_power_multiplier = 1.5
+	power = -550
+
+	target_weights = {
+		titan = 2
+		battleship = 3
+		cruiser = 2
+		crisis_cruiser = 2
+		offspring_cruiser = 2
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+# Dedicated X
+
+weapon_component_template = {
+	key = "K5_X_IMAGINARY_LASER_2"
+	size = extra_large
+	type = instant
+	prio_projectile = yes
+
+	icon = "GFX_ship_part_twin_imaginary_x"
+	icon_frame = 1
+
+	# firing_arc = 300
+	use_ship_kill_target = no
+
+	prerequisites = { "tech_imaginary_laser_x" } #tempary
+	component_set = "IMAGINARY_X"
+	projectile_gfx = "imaginary_laser_x"
+	tags = { weapon_type_energy weapon_role_artillery x_slot }
+	ai_tag_weight = 0
+	# upgrades_to = "ENERGY_LANCE_2"
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 130
+			rare_crystals = 80
+			sr_dark_matter = 120
+		}
+		upkeep = {
+			energy = 110
+		}
+	}
+
+	damage = { min = 200000 max = 300000 }
+	windup = { min = 140 max = 150 }
+	total_fire_time = 160
+	hull_damage = 1.5
+	shield_damage = 6
+	shield_penetration = 15
+	armor_damage = 1.5
+	armor_penetration = 1.5
+	range = 580
+	min_range = 20
+	accuracy = 2.5
+	tracking = 1
+	size_damage_factor = 1.5
+	military_power_multiplier = 1.5
+	power = -550
+
+	target_weights = {
+		titan = 2
+		battleship = 3
+		cruiser = 2
+		crisis_cruiser = 2
+		offspring_cruiser = 2
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+weapon_component_template = {
+	key = "K5_T_IMAGINARY_LASER_1"
+	size = titanic
+	type = instant
+	prio_projectile = yes
+
+	icon = "GFX_ship_part_twin_imaginary"
+	icon_frame = 1
+
+	# firing_arc = 270.0
+	use_ship_kill_target = no
+
+	tags = { weapon_type_energy weapon_role_artillery t_slot }
+	prerequisites = { "tech_imaginary_weapon" } #tempary
+	component_set = "IMAGINARY_WPN"
+	projectile_gfx = "imaginary_laser_x"
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 150
+			rare_crystals = 100
+			sr_dark_matter = 180
+		}
+		upkeep = {
+			energy = 120
+		}
+	}
+	upgrades_to = "K5_T_IMAGINARY_LASER_2"
+
+	damage = { min = 30000 max = 50000 }
+	windup = { min = 120 max = 130 }
+	total_fire_time = 160
+	hull_damage = 1.5
+	shield_damage = 6
+	shield_penetration = 15
+	armor_damage = 1.5
+	armor_penetration = 1.5
+	range = 580
+	min_range = 20
+	accuracy = 2.5
+	tracking = 1
+	size_damage_factor = 1.5
+	military_power_multiplier = 1
+	power = -600
+
+
+	target_weights = {
+		titan = 2
+		battleship = 3
+		cruiser = 2
+		crisis_cruiser = 2
+		offspring_cruiser = 2
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+# Dedicated T
+
+weapon_component_template = {
+	key = "K5_T_IMAGINARY_LASER_2"
+	size = titanic
+	type = instant
+	prio_projectile = yes
+
+	icon = "GFX_ship_part_twin_imaginary_t"
+	icon_frame = 1
+
+	# firing_arc = 270.0
+	use_ship_kill_target = no
+
+	tags = { weapon_type_energy weapon_role_artillery t_slot }
+	prerequisites = { "tech_imaginary_laser_t" } #tempary
+	component_set = "IMAGINARY_T"
+	projectile_gfx = "imaginary_laser_t"
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 150
+			rare_crystals = 100
+			sr_dark_matter = 180
+		}
+		upkeep = {
+			energy = 120
+		}
+	}
+
+	damage = { min = 400000 max = 500000 }
+	windup = { min = 120 max = 130 }
+	total_fire_time = 160
+	hull_damage = 1.5
+	shield_damage = 6
+	shield_penetration = 15
+	armor_damage = 1.5
+	armor_penetration = 1.5
+	range = 580
+	min_range = 20
+	accuracy = 2.5
+	tracking = 1
+	size_damage_factor = 1.5
+	military_power_multiplier = 1
+	power = -600
+
+
+	target_weights = {
+		titan = 2
+		battleship = 3
+		cruiser = 2
+		crisis_cruiser = 2
+		offspring_cruiser = 2
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+#######################
+# MISSILES / TORPEDOS #
+#######################
+
+weapon_component_template = {
+	key = "IMAGINARY_TORPEDO"
+	size = torpedo
+	entity = "turret_torpedo_entity"
+
+	icon = "GFX_ship_part_singularity_torpedo"
+	icon_frame = 1
+	type = missile
+
+	firing_arc = 25.0
+
+	prerequisites = { "tech_singularity_missiles_unlock" }
+
+	damage = { min = 100000 max = 150000 }
+	windup = { min = 20 max = 35 }
+	range = 480
+	min_range = 15.0
+	missile_speed = 80
+	missile_evasion = 2.50
+	missile_health = 1000.0
+	tracking = 1
+	accuracy = 1
+	total_fire_time = 40
+	shield_damage = 11
+	shield_penetration = 0.25
+	armor_damage = 11
+	armor_penetration = 0.25
+	hull_damage = 11
+	missile_retarget_range = 100
+	size_damage_factor = 10
+	power = -1500
+
+	component_set = "IMAGINARY_TORPEDO"
+	projectile_gfx = "large_torpedo"
+	tags = { weapon_type_explosive weapon_type_energy g_slot }
+	ai_tags = { weapon_role_anti_shield explosive explosive_stealth weapon_role_artillery artillery artillery_stealth}
+	# upgrades_to = "TORPEDO_2"
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 150
+			energy = 500
+		}
+		upkeep = {
+			energy = 100
+		}
+	}
+}
+
+weapon_component_template = {
+	key = "IMAGINARY_MISSILE_S"
+	size = small
+	entity = "invisible_turret_entity"
+	type = missile
+	icon = "GFX_ship_part_imaginary_missile"
+	icon_frame = 1
+	power = -200
+	component_set = "IMAGINARY_MISSILE_S"
+	projectile_gfx = "single_imaginary_missile"
+	tags = { weapon_type_anticompound weapon_type_energy }
+	ai_tag_weight = 0
+
+	# firing_arc = 360
+	min_range = 1
+	use_ship_kill_target = no
+
+	prerequisites = { "tech_singularity_missiles_unlock" }
+
+	damage = { min = 625 max = 1375 }
+	windup = { min = 5 max = 15 }
+	range = 350
+	missile_speed = 100
+	missile_evasion = 5.00
+	missile_health = 1000.0
+	tracking = 1
+	accuracy = 1
+	total_fire_time = 20
+	shield_damage = 6
+	shield_penetration = 0.25
+	armor_damage = 6
+	armor_penetration = 0.25
+	hull_damage = 6
+	missile_retarget_range = 80
+	size_damage_factor = 5
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 100
+			energy = 100
+		}		
+		upkeep = {
+			energy = 100
+		}
+	}
+	ai_tags = { weapon_role_artillery weapon_role_anti_shield artillery_stealth energy_torpedoes energy_torpedoes_stealth}	#tags must be pre-registered in common/weapon_tags
+	ai_weight = {
+		weight = 0
+	}
+}
+
+weapon_component_template = {
+	key = "IMAGINARY_MISSILE_M"
+	size = medium
+	entity = "invisible_turret_entity"
+	type = missile
+	icon = "GFX_ship_part_imaginary_missile_launcher"
+	icon_frame = 1
+	power = -200
+	component_set = "IMAGINARY_MISSILE_M"
+	projectile_gfx = "multiple_imaginary_missiles"
+	tags = { weapon_type_anticompound weapon_type_energy }
+	ai_tag_weight = 0
+
+	# firing_arc = 360
+	min_range = 1
+	use_ship_kill_target = no
+
+	prerequisites = { "tech_singularity_missiles_unlock" }
+
+	damage = { min = 1050 max = 2750 }
+	windup = { min = 1 max =  10 }
+	range = 350
+	missile_speed = 100
+	missile_evasion = 5.00
+	missile_health = 1000.0
+	tracking = 1
+	accuracy = 1
+	total_fire_time = 5
+	shield_damage = 6
+	shield_penetration = 0.25
+	armor_damage = 6
+	armor_penetration = 0.25
+	hull_damage = 6
+	missile_retarget_range = 80
+	size_damage_factor = 5
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 400
+			energy = 800
+		}		
+		upkeep = {
+			energy = 200
+		}
+	}
+	ai_tags = { weapon_role_artillery weapon_role_anti_shield artillery_stealth energy_torpedoes energy_torpedoes_stealth}	#tags must be pre-registered in common/weapon_tags
+	ai_weight = {
+		weight = 0
+	}
+}
+

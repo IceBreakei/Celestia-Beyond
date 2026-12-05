@@ -1,0 +1,97 @@
+weapon_component_template = {
+	key = "OVERSEERS_ERASURE"
+	size = extra_large
+	type = instant
+
+	icon = "GFX_ship_part_overseer_erasure"
+	icon_frame = 1
+
+	use_ship_kill_target = no
+	power = -100000
+
+	prerequisites = { "tech_sword_of_radiance" }
+
+	component_set = "OVERSEERS_ERASURE"
+	projectile_gfx = "anti_existance"
+	tags = { weapon_type_energy weapon_type_anticompound }
+	size_restriction = { quasarmod_quasarcraft }
+
+
+	damage = { min = 24625000 max = 29500000 }
+	windup = { min = 100 max = 100 }
+	total_fire_time = 120
+	range = 1000
+	accuracy = 0.9
+	tracking = 0.8
+	resources = {
+		category = ship_components
+		upkeep = {
+			ovs_essence = 1
+		}
+	}
+}
+
+weapon_component_template = {
+	key = "OVERSEERS_ERASURE_S"
+	size = extra_large
+	type = instant
+
+	icon = "GFX_ship_part_overseer_erasure"
+	icon_frame = 1
+
+	use_ship_kill_target = no
+	power = -50000
+
+	prerequisites = { "tech_sword_of_radiance" }
+
+	component_set = "OVERSEERS_ERASURE_S"
+	projectile_gfx = "anti_existance_s"
+	tags = { weapon_type_energy weapon_type_anticompound }
+	size_restriction = { giga_systemcraft giga_gc_systemcraft }
+
+
+	damage = { min = 15625000 max = 20500000 }
+	windup = { min = 100 max = 100 }
+	total_fire_time = 120
+	range = 1000
+	accuracy = 0.9
+	tracking = 0.8
+	resources = {
+		category = ship_components
+		upkeep = {
+			ovs_essence = 0.8
+		}
+	}
+}
+# giga_systemcraft giga_massive_planet giga_planet_behemoth giga_planet_behemoth_fe giga_war_moon_fe
+
+weapon_component_template = {
+	key = "OVERSEERS_ERASURE_X"
+	size = extra_large
+	type = instant
+
+	icon = "GFX_ship_part_overseer_erasure"
+	icon_frame = 1
+
+	use_ship_kill_target = no
+	power = -1000
+
+	prerequisites = { "tech_sword_of_radiance" }
+
+	component_set = "OVERSEERS_ERASURE_X"
+	projectile_gfx = "anti_existance_x"
+	tags = { weapon_type_energy weapon_type_anticompound }
+
+	damage = { min = 14625000 max = 19500000 }
+	windup = { min = 150 max = 150 }
+	total_fire_time = 140
+	range = 1000
+	accuracy = 0.9
+	tracking = 0.8
+	resources = {
+		category = ship_components
+		upkeep = {
+			ovs_essence = 0.5
+		}
+	}
+}

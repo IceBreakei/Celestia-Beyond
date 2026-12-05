@@ -1,0 +1,58 @@
+# # your custom Titan size, only buildable by Divine Federation origin
+# dfn_titan = {
+#     formation_priority = @titan_formation_priority
+#     max_speed = @speed_slow
+#     acceleration = 0.2
+#     rotation_speed = 0.15
+#     collision_radius = @titan_collision_radius
+#     max_hitpoints = @titan_hp
+#     modifier = { ship_evasion_add = @titan_evasion }
+#     size_multiplier = 16
+#     fleet_slot_size = 8
+
+#     section_slots = {
+#         bow   = { locator = "part1" }
+#         mid   = { locator = "part2" }
+#         stern = { locator = "part3" }
+#     }
+#     num_target_locators = 4
+#     is_space_station = no
+#     icon = ship_size_military_16
+#     base_buildtime = @titan_build_time
+#     can_have_federation_design = yes
+#     enable_default_design = yes
+#     enable_3dview_in_ship_browser = yes
+
+#     selectable = { has_origin = origin_divine_federation }
+
+#     default_behavior = artillery
+#     role_background = "GFX_role_selection_titan"
+#     ship_roles = { artillery }
+
+#     prerequisites = { "tech_titans" }
+
+#     combat_disengage_chance = 1.25
+#     class = shipclass_military
+#     construction_type = starbase_shipyard
+
+#     # these ensure you can mount reactors/shields/auras/etc
+#     required_component_set = "power_core"
+#     required_component_set = "ftl_components"
+#     required_component_set = "thruster_components"
+#     required_component_set = "sensor_components"
+#     required_component_set = "combat_computers"
+#     required_component_set = "ship_aura_components"
+
+#     resources = {
+#         category = ships
+#         upkeep = {
+#             energy = @titan_upkeep_energy
+#             alloys = @titan_upkeep_alloys
+#         }
+#         logistics = { trade = @titan_logistic_upkeep_trade }
+#     }
+
+#     min_upgrade_cost = { alloys = 16 }
+
+#     ai_ship_data = { min = 1 max = 15 planet_mult = 0.1 }
+# }

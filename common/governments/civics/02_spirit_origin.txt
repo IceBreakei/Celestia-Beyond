@@ -1,0 +1,50 @@
+origin_divine_federation = {
+	picture = "GFX_origin_divine_federation"
+	icon = "gfx/interface/icons/origins/origin_divine_federation.dds"
+	initializers = { ssb_eden_system_initializer }
+	possible = {
+		ethics = {
+			OR = {
+				value = ethic_materialist
+				value = ethic_fanatic_materialist
+				value = ethic_militarist
+				value = ethic_fanatic_militarist
+			}
+		}
+		civics = {
+			NOR = {
+				value = civic_merchant_guilds
+				value = civic_exalted_priesthood
+				value = civic_aristocratic_elite
+				value = civic_shared_burden
+			}
+		}
+		civics = {
+			value = civic_core
+		}
+        
+	}
+	modifier = {
+		country_claim_influence_cost_mult = -0.2
+        building_time_mult = -0.2
+        ascension_perks_add = 1
+		planet_stability_add = 10
+		pop_government_ethic_attraction = 0.25
+		starbase_building_build_speed_mult = 0.2
+		starbase_shipyard_build_speed_mult = 0.2
+		country_naval_cap_mult = -0.2
+		megastructure_build_speed_mult = 0.1
+
+	}
+	random_weight = {
+		base = 0
+	}
+    traits = { 
+        trait = trait_spirit_check
+    }
+	
+	hide_modifiers = yes
+    is_origin = yes
+	advanced_start = yes
+	pickable_at_start = yes
+}

@@ -1,0 +1,610 @@
+# ssb_eden_system_initializer = {
+# 	name = "Eden"
+# 	class = "sc_g"
+# 	asteroid_belt = {
+# 		type = rocky_asteroid_belt
+# 		radius = 185
+# 	}
+# 	usage = custom_empire
+# 	init_effect = {
+# 		every_neighbor_system = {
+# 			set_star_flag = empire_cluster
+# 			every_neighbor_system = {
+# 				set_star_flag = empire_cluster
+# 			}
+# 		}
+# 		generate_home_system_resources = yes
+# 	}
+# 	planet = {
+# 		name = "Eden"
+# 		class = "pc_g_star"
+# 		orbit_distance = 0
+# 		orbit_angle = 1
+# 		size = 30
+# 		has_ring = no
+# 	}
+# 	planet = {
+# 		name = "Uriel"
+# 		class = "pc_molten"
+# 		orbit_distance = 75
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 9
+# 		has_ring = no
+# 		moon = {
+# 			name = "Ground Zero"
+# 			class = "pc_molten"
+# 			orbit_distance = 12
+# 			orbit_angle = {
+# 				min = 90
+# 				max = 270
+# 			}
+# 			size = 4
+# 		}
+# 	}
+# 	planet = {
+# 		name = "Raphael"
+# 		class = "pc_city"
+# 		orbit_distance = 35
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 21
+# 		has_ring = no
+# 		tile_blockers = none
+# 		modifiers = none
+# 		init_effect = {
+# 			prevent_anomaly = yes
+# 		}
+# 	}
+# 	planet = {
+# 		name = "Core"
+# 		class = "pc_shielded"
+# 		orbit_distance = 35
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 1
+# 		has_ring = no
+# 		moon = {
+# 			name = "Millennium"
+# 			class = "pc_gaia"
+# 			orbit_distance = 10
+# 			orbit_angle = {
+# 				min = 0
+# 				max = 0
+# 			}
+# 			size = 30
+# 			starting_planet = yes
+# 			tile_blockers = none
+# 			modifiers = none
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 			}
+# 			init_effect = {
+# 				generate_start_buildings_and_blockers = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Heaven"
+# 			class = "pc_gaia"
+# 			orbit_distance = 0
+# 			orbit_angle = {
+# 				min = 180
+# 				max = 180
+# 			}
+# 			size = 30
+# 			tile_blockers = none
+# 			modifiers = none
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				# add_deposit = d_the_zone
+# 			}
+# 		}
+# 	}
+# 	planet = {
+# 		name = "Sariel"
+# 		class = "pc_asteroid"
+# 		orbit_distance = 40
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 4
+# 		has_ring = no
+# 	}
+# 	planet = {
+# 		name = "Odin"
+# 		class = "pc_asteroid"
+# 		orbit_distance = 0
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 3
+# 		has_ring = no
+# 	}
+# 	planet = {
+# 		name = "Fenrir"
+# 		class = "pc_asteroid"
+# 		orbit_distance = 0
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 2
+# 		has_ring = no
+# 	}
+# 	planet = {
+# 		name = "Solaris"
+# 		class = "pc_asteroid"
+# 		orbit_distance = 0
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 4
+# 		has_ring = no
+# 	}
+# 	planet = {
+# 		name = "Nebula"
+# 		class = "pc_tundra"
+# 		orbit_distance = 50
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 30
+# 		has_ring = yes
+# 		change_orbit = 5
+# 		tile_blockers = none
+# 		modifiers = none
+# 		init_effect = {
+# 			prevent_anomaly = yes
+# 		}
+# 	}
+# 	planet = {
+# 		name = "Ashtar"
+# 		class = "pc_gas_giant"
+# 		orbit_distance = 35
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 38
+# 		change_orbit = 8
+# 		has_ring = yes
+# 		change_orbit = 5
+# 		moon = {
+# 			name = "Alpha"
+# 			class = pc_shattered
+# 			orbit_distance = 20
+# 			orbit_angle = 30
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Beta"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Charlie"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Delta"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Echo"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Foxtrit"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Golf"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		moon = {
+# 			name = "Hotel"
+# 			class = pc_shattered
+# 			orbit_distance = 0
+# 			orbit_angle = 45
+# 			init_effect = {
+# 				prevent_anomaly = yes
+# 				clear_deposits = yes
+# 			}
+# 		}
+# 		init_effect = {
+# 			set_planet_entity = {
+# 				entity = gas_giant_uranus_entity
+# 				atmosphere_color = {
+# 					0.548
+# 					0.519
+# 					0.9
+# 				}
+# 				atmosphere_intensity = 0.1
+# 				atmosphere_width = 1
+# 			}
+# 			# add_deposit = d_exotic_gases_5
+# 			# add_deposit = d_volatile_motes_5
+# 			# add_deposit = d_dark_matter_deposit_3
+# 		}
+# 	}
+# 	planet = {
+# 		name = "Celestia"
+# 		class = "pc_continental"
+# 		orbit_distance = 35
+# 		orbit_angle = {
+# 			min = 90
+# 			max = 270
+# 		}
+# 		size = 18
+# 		has_ring = yes
+# 		change_orbit = 5
+# 		tile_blockers = none
+# 		modifiers = none
+# 		init_effect = {
+# 			prevent_anomaly = yes
+# 		}
+# 	}
+# 	neighbor_system = {
+# 		distance = {
+# 			min = 10
+# 			max = 35
+# 		}
+# 		initializer = "ring_world_init_01"
+# 	}
+	
+# 	neighbor_system = {
+#         distance = { min = 10 max = @distance }	
+#         initializer = "sol_system"
+#     }
+# }
+
+ssb_eden_system_initializer = {
+	name = "Eden"
+	class = "sc_g"
+	asteroid_belt = {
+		type = rocky_asteroid_belt
+		radius = 180
+	}
+	usage = origin
+	init_effect = {
+		every_neighbor_system = {
+			set_star_flag = empire_cluster
+			every_neighbor_system = {
+				set_star_flag = empire_cluster
+			}
+		}
+		generate_home_system_resources = yes
+	}
+	planet = {
+		name = "Eden"
+		class = "pc_g_star"
+		orbit_distance = 0
+		orbit_angle = 1
+		size = 50
+		has_ring = no
+	}
+	planet = {
+		name = "Uriel"
+		class = "pc_molten"
+		orbit_distance = 75
+		orbit_angle = { min = 90 max = 270 }
+		size = 9
+		has_ring = no
+		init_effect = {
+			add_deposit = d_minerals_6
+		}
+		moon = {
+			name = "Ground Zero"
+			class = "pc_nuked"
+			orbit_distance = 12
+			orbit_angle = { min = 90 max = 270 }
+			size = 5
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+	}
+	planet = {
+		name = "Raphael"
+		class = "pc_city"
+		orbit_distance = 35
+		orbit_angle = { min = 90 max = 270 }
+		size = 21
+		has_ring = no
+		tile_blockers = none
+		modifiers = none
+		init_effect = {
+			prevent_anomaly = yes
+		}
+	}
+	planet = {
+		name = "Core"
+		class = "pc_shielded"
+		orbit_distance = 35
+		orbit_angle = { min = 90 max = 270 }
+		size = 1
+		has_ring = no
+		moon = {
+			name = "Millennium"
+		class = "pc_gaia"
+			orbit_distance = 10
+			orbit_angle = { min = 0 max = 0 }
+			size = 16
+			starting_planet = yes
+			tile_blockers = none
+			modifiers = none
+			init_effect = {
+				prevent_anomaly = yes
+			}
+			init_effect = {
+				generate_start_buildings_and_blockers = yes
+			}
+		}
+		moon = {
+			name = "Heaven"
+		class = "pc_gaia"
+			orbit_distance = 0
+			orbit_angle = { min = 180 max = 180 }
+			size = 30
+			tile_blockers = none
+			modifiers = none
+			init_effect = {
+				prevent_anomaly = yes
+				add_deposit = d_the_zone
+			}
+		}
+	}
+	planet = {
+		name = "Sariel"
+		class = "pc_asteroid"
+		orbit_distance = 40
+		orbit_angle = { min = 90 max = 270 }
+		size = 4
+		has_ring = no
+		init_effect = {
+			clear_deposits = yes
+		}
+	}
+	planet = {
+		name = "Odin"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = { min = 90 max = 270 }
+		size = 3
+		has_ring = no
+		init_effect = {
+			clear_deposits = yes
+		}
+	}
+	planet = {
+		name = "Fenrir"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = { min = 90 max = 270 }
+		size = 2
+		has_ring = no
+		init_effect = {
+			clear_deposits = yes
+		}
+	}
+	planet = {
+		name = "Solaris"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = { min = 90 max = 270 }
+		size = 4
+		has_ring = no
+		init_effect = {
+			clear_deposits = yes
+		}
+	}
+	planet = {
+		name = "Triana"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = { min = 90 max = 270 }
+		size = 6
+		has_ring = no
+		init_effect = {
+			clear_deposits = yes
+		}
+	}
+	planet = {
+		name = "Nebula"
+		class = "pc_tundra"
+		orbit_distance = 30
+		orbit_angle = { min = 90 max = 270 }
+		size = 31
+		has_ring = yes
+		change_orbit = 5
+		tile_blockers = none
+		modifiers = none
+		init_effect = {
+			prevent_anomaly = yes
+			add_deposit = d_irradiated_ruins
+			add_deposit = d_ancient_particle_accelerator
+		}
+	}
+	planet = {
+		name = "Ashtar"
+		class = "pc_gas_giant"
+		orbit_distance = 45
+		orbit_angle = { min = 90 max = 270 }
+		size = 50
+		change_orbit = 8
+		has_ring = yes
+		moon = {
+			name = "Alpha"
+			class = pc_shattered
+			orbit_distance = 15
+			orbit_angle = 30
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Beta"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Charlie"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Delta"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Echo"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Foxtrit"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Golf"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		moon = {
+			name = "Hotel"
+			class = pc_shattered
+			orbit_distance = 0
+			orbit_angle = 45
+			size = 15
+			init_effect = {
+				prevent_anomaly = yes
+				clear_deposits = yes
+			}
+		}
+		init_effect = {
+			set_planet_entity = {
+				entity = gas_giant_uranus_entity
+				atmosphere_color = hsv { 0.548 0.519 0.9 }
+				atmosphere_intensity = 0.1
+				atmosphere_width = 1.0
+			}
+			# add_deposit = d_exotic_gases_5
+			# add_deposit = d_exotic_gases_5
+			# add_deposit = d_exotic_gases_5
+			# add_deposit = d_exotic_gases_3
+			# add_deposit = d_volatile_motes_5
+			# add_deposit = d_volatile_motes_2
+			# add_deposit = d_dark_matter_deposit_3
+		}
+	}
+	planet = {
+		name = "Celestia"
+		class = "pc_continental"
+		orbit_distance = 40
+		orbit_angle = { min = 90 max = 270 }
+		size = 18
+		has_ring = yes
+		change_orbit = 5
+		tile_blockers = none
+		modifiers = none
+		init_effect = {
+			prevent_anomaly = yes
+			add_deposit = d_rushing_waterfalls
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_hot_springs
+		}
+	}
+	neighbor_system = {
+		distance = { min = 10 max = 35 }
+		initializer = "ring_world_init_01"
+	}
+}

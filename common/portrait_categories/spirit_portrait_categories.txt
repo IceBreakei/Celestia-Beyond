@@ -1,0 +1,6 @@
+spirit_category = {
+    name = SPIRIT
+    sets = {
+        spirit_set
+    }
+}

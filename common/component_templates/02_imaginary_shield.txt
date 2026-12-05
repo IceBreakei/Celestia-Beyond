@@ -1,0 +1,98 @@
+utility_component_template = {
+	key = "S_IMAGINARY_SLD"
+	size = small
+	icon = "GFX_ship_part_shield_imaginary"
+	icon_frame = 1
+	power = @power_S7
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = @shield_l_t5_cost
+			sr_dark_matter = @shield_l_t5_cost
+		}
+		upkeep = {
+			energy = 30
+		}
+	}
+	modifier = {
+		ship_shield_add = 1000
+		ship_shield_regen_add_static = 30 #Regeneration per day
+	}
+	prerequisites = { "tech_imaginary_shield" }
+	component_set = "IMAGINARY_SLD"
+	# upgrades_to = "SMALL_SHIELD_2"
+
+	ship_modifier = {
+		ship_shield_hardening_add = 0.8
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+utility_component_template = {
+	key = "M_IMAGINARY_SLD"
+	size = medium
+	icon = "GFX_ship_part_shield_imaginary"
+	icon_frame = 1
+	power = @power_M7
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = @shield_l_t6_cost
+			sr_dark_matter = @shield_l_t6_cost
+		}
+		upkeep = {
+			energy = 40
+		}
+	}
+	modifier = {
+		ship_shield_add = 2500
+		ship_shield_regen_add_static = 40 #Regeneration per day
+	}
+	prerequisites = { "tech_imaginary_shield" }
+	component_set = "IMAGINARY_SLD"
+	# upgrades_to = "MEDIUM_SHIELD_2"
+
+	ship_modifier = {
+		ship_shield_hardening_add = 0.85
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
+
+utility_component_template = {
+	key = "L_IMAGINARY_SLD"
+	size = large
+	icon = "GFX_ship_part_shield_imaginary"
+	icon_frame = 1
+	power = @power_L7
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = @shield_l_t7_cost
+			sr_dark_matter = @shield_l_t7_cost
+		}
+		upkeep = {
+			energy = 50
+		}
+	}
+	modifier = {
+		ship_shield_add = 5000
+		ship_shield_regen_add_static = 50 #Regeneration per day
+	}
+	prerequisites = { "tech_imaginary_shield" }
+	component_set = "IMAGINARY_SLD"
+	# upgrades_to = "LARGE_SHIELD_2"
+
+	ship_modifier = {
+		ship_shield_hardening_add = 0.9
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}

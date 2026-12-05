@@ -1,0 +1,121 @@
+co_eternium = {
+	#AI_category = strategic_resource
+	tradable = no
+	max = 300000
+	tooltip_decimals = 120
+	# deficit_modifier = 
+	visibility_prerequisite = {
+		OR = {
+			has_technology = tech_eternium_resource
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+}
+
+co_quartz = {
+	#AI_category = strategic_resource
+	tradable = no
+	max = 300000
+	tooltip_decimals = 120
+
+	visibility_prerequisite = {
+		OR = {
+			has_technology = tech_eternium_resource
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+}
+
+co_shadow = {
+	#AI_category = strategic_resource
+	tradable = no
+	max = 300000
+	tooltip_decimals = 120
+
+	visibility_prerequisite = {
+		OR = {
+			has_technology = tech_eternium_resource
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+}
+
+co_alternium = {
+	#AI_category = strategic_resource
+	tradable = no
+	max = 300000
+	tooltip_decimals = 120
+
+	visibility_prerequisite = {
+		OR = {
+			has_technology = tech_eternium_resource
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+}
+
+co_dark = {
+	#AI_category = strategic_resource
+	tradable = no
+	max = 300000
+	tooltip_decimals = 120
+
+	visibility_prerequisite = {
+		OR = {
+			has_technology = tech_eternium_resource
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+}
+
+# future stuff
+
+#tasa_danium = {
+#	#AI_category = strategic_resource
+#	tradable = no
+#	max = 300000
+#	tooltip_decimals = 120
+#
+#	visibility_prerequisite = {
+#		OR = {
+#			has_technology = tech_eternium_resource
+#			has_civic = civic_tasa
+#			has_origin = origin_divine_federation
+#		}
+#	}
+#}
+
+#tasa_chronium = {
+#	#AI_category = strategic_resource
+#	tradable = no
+#	max = 300000
+#	tooltip_decimals = 120
+#
+#	visibility_prerequisite = {
+#		OR = {
+#			has_technology = #
+#			has_civic = civic_tasa
+#			has_origin = origin_divine_federation
+#		}
+#	}
+#}
+
+ovs_essence = {
+	#AI_category = strategic_resource
+	tradable = no
+	max = 100000
+	tooltip_decimals = 120
+
+	visibility_prerequisite = {
+		OR = {
+			has_technology = tech_overseer_will
+			has_civic = civic_core
+			has_origin = origin_divine_federation
+		}
+	}
+}

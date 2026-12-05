@@ -1,0 +1,4 @@
+spriteType = {
+	name = "GFX_job_overseer"
+	textureFile = "gfx/interface/icons/jobs/job_overseer.dds"
+}

@@ -1,0 +1,71 @@
+﻿l_english:
+
+building_unity_overseer: "Celestial Civil Managment Centre"
+building_unity_overseer_desc: "§LThe Managment centre that manages all things that go in and out of the nation of technology as well as to mediate transactions between the three factions. This is the upgraded t3 version because I am too lazy to add t1 and t2 lol.§!\n"
+
+building_ovs_essence: "Overseer's Essence"
+building_unity_overseer_desc: "§LThe Overseer fills this up on a regular bases for the nation to use.§!\n"
+
+tech_aperture_alloy_1: "Metal Productions Facility"
+tech_aperture_alloy_1_desc: "§LUnlocks the old facilities Divinity used when they didnt have Aperture to rely everything on.§!\n"
+
+tech_aperture_alloy_2: "Aperture Induestries Metalworks Facility"
+tech_aperture_alloy_2_desc: "§LUnlocks the old facilities Divinity used when they didnt have Aperture to rely everything on.§!\n"
+
+
+building_aperture_alloy_1: "Metal Productions Facility"
+building_aperture_alloy_1_desc: "§LProduction Facility to produce metal using federation techniques§!\n"
+
+building_aperture_alloy_2: "Aperture Metal Production Facility"
+building_aperture_alloy_2_desc: "§LProduction Facility with Aperture Standerds to produce metal for the Divine Federation§!\n"
+
+building_aperture_alloy_3: "Aperture Industries Automated Metalworks"
+building_aperture_alloy_3_desc: "§LFully automated productions facility, jobs only for maintence of work lines.§!\n"
+
+building_eternium_consumer_goods_1: "Civilian Goods Production Facility"
+building_eternium_consumer_goods_1_desc: "§LProduction Facility to produce consumption goods using federation techniques.§!\n"
+
+building_eternium_consumer_goods_2: "Aperture Civilian Goods Production Facility"
+building_eternium_consumer_goods_2_desc: "§LProduction Facility with Aperture Standerds to produce consumer goods for the Civilians and Counters§!\n"
+
+building_eternium_consumer_goods_3: "Aperture Civilian Goods Production Facility"
+building_eternium_consumer_goods_3_desc: "§LFully automated productions facility, jobs only for maintence of work lines.§!\n"
+
+building_eternium_reactor_1: "Small Aperture Industries Eternium Reactor"
+building_eternium_reactor_1_desc: "§LA reactor powered by Eternium to provide energy to the nation.§!\n"
+
+building_eternium_reactor_2: "Aperture Industries Eternium Reactor"
+building_eternium_reactor_2_desc: "§LA upgrade reactor powered by Eternium to provide energy to the nation.§!\n"
+
+building_eternium_reactor_3: "Celestial Alternium Reactor"
+building_eternium_reactor_3_desc: "§LA reactor powered by Alternium to provide energy to the nation.§!\n"
+
+#
+
+tech_aperture_nanite_1: "Minor Aperture Nanite Facility"
+tech_aperture_nanite_1_desc: "§LA small Aperture Industries Nanite Facility§!\n"
+
+building_nanite_production_1: "Minor Aperture Nanite Facility"
+building_nanite_production_1_desc: "§LA small Aperture Industries Nanite Facility§!\n"
+
+building_nanite_production_2: "Automated Aperture Nanite Facility"
+building_nanite_production_2_desc: "§LA full scale Aperture Industries Nanite Facility§!\n"
+
+building_nanite_production_2: "Automated Aperture Nanite Facility"
+building_nanite_production_2_desc: "§LA full scale Aperture Industries Nanite Facility§!\n"
+
+#
+
+building_eternium_1: "Paragon Eternium Production Facility"
+building_eternium_1_desc: "§LSmall CO Farm used to produce Eternium§!\n"
+
+building_eternium_2: "Paragon Eternium Refinement Facility"
+building_eternium_2_desc: "§LLarge Paragon Facility used to produce and refine Eternium§!\n"
+
+#
+
+building_paragonian_research_facility_1: "Future-At-War Research Facility"
+building_paragonian_research_facility_1_desc: "§LStanderd Future-At-War Research Facility. Nothing Special about it§!\n"
+
+building_paragonian_research_facility_2: "Specialized Future-At-War Research Facility"
+building_paragonian_research_facility_2_desc: "§LFuture-At-War Research Facility designated to research Paragonians and Corruption Rays.§!\n"

@@ -1,0 +1,50 @@
+component_set = {
+	key = "IMAGINARY_WPN"
+
+	icon = "GFX_ship_part_twin_imaginary"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "IMAGINARY_WPN_L"
+
+	icon = "GFX_ship_part_twin_imaginary"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "IMAGINARY_X"
+
+	icon = "GFX_ship_part_twin_imaginary_x"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "IMAGINARY_T"
+
+	icon = "GFX_ship_part_twin_imaginary_t"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "IMAGINARY_TORPEDO"
+
+	icon = "GFX_ship_part_singularity_torpedo"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "IMAGINARY_MISSILE_S"
+
+	icon = "GFX_ship_part_imaginary_missile"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "IMAGINARY_MISSILE_M"
+
+	icon = "GFX_ship_part_imaginary_missile_launcher"
+	icon_frame = 1
+}
+
+

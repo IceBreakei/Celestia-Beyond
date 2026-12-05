@@ -1,0 +1,34 @@
+tech_imaginary_shield = {
+	area = physics
+	cost = @dfn_k5cost2
+	tier = 5
+	category = { particles }
+	prerequisites = { "tech_imaginary_weapon" }
+	weight = 999999 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+	}
+}

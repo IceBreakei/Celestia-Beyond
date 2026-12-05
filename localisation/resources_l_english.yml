@@ -1,0 +1,51 @@
+﻿l_english:
+
+
+
+tech_eternium_resource: "Eternium"
+tech_eternium_resource_desc: "§LEternium crystal is a mineral and energy resource acquired from hunting Corrupted Objects.§!\n"
+##
+
+planet_counter: "Taskforce Employees"
+
+counter: "Counter"
+counter_desc: "§LA Counter of the Adminsitration.§!\n"
+
+job_counter:  "Taskforce Employee"
+job_counter_plural_desc: "§LCounters of the Adminsitration.§!\n"
+
+job_counter_plural: "Taskforce Employees"
+job_counter_plural_desc: "§LCounters of the Adminsitration.§!\n"
+
+mod_job_counter_add: "TaskForce Employees: "
+
+mod_planet_counter_minerals_upkeep_add: "£minerals£ $minerals$ Upkeep from £job_counter£ $job_counter_plural$:"
+mod_planet_counter_food_upkeep_add: "£food£ $food$ Upkeep from £job_counter£ $job_counter_plural$:"
+mod_planet_artisans_co_eternium_upkeep_add: "£co_eternium£ $co_eternium$ Upkeep of [GetArtisanIcon] [GetArtisanPlural]"
+
+
+mod_planet_counter_co_eternium_produces_add: "£co_eternium£ $co_eternium$ obtained from £job_counter£ $job_counter_plural$"
+mod_planet_counter_co_quartz_produces_add: "£co_quartz£ $£co_quartz£$ refined by £job_counter£ $job_counter_plural$"
+mod_planet_counter_co_alternium_produces_add: "£co_alternium£ $£co_alternium£$ materialized from £job_counter£ $job_counter_plural$"
+
+counter_desc: "§LA Counter of the Adminsitration.§!\n"
+
+#
+
+co_eternium: "Eternium"
+co_eternium_desc: "§LEternium crystal is a mineral and energy resource acquired from hunting Corrupted Objects.§!\n"
+
+co_quartz: "Quartz"
+co_quartz_desc: "§LQuartz is condensed eternium ore. Currently, it is only used as a form of currency within the Federation industry.§!\n"
+
+co_shadow: "Shadow Fragment"
+co_shadow_desc: "§LShadow fragments are a type of altered eternium that is obtained from C.O.s found in Shadow Palaces. It is used to create Spectral and Phantom gear and weapons, equipment and components that not only grant their users incredible power but also purportedly have supernatural properties.§!\n"
+
+co_alternium: "Alternium"
+co_alternium_desc: "§LAlternium is eternium that has been refined and purified. It is a crystalized miracle. Colloquially known as 'pure possibilities', it outputs far more energy than a Nova-class reactor when used as fuel. Alternium reactors are frequently used to create and power K4+ Level gear. Just by equipping a Alternium Reactor, a regular Combatant/Counter grade will be raised by one or two grades.\n\nWhen used on its own, Alternium can grant Spirits additional powers based on their willpower or 'possibility' (hence the crystal's nickname). In Klorra and Venda's case, they gained a massive increase in power as well as the ability of flight without electromagnetics and, apparently, metal manipulation (the last of which allowed them to instantaneously craft their EPF Unit). But, like Counter watches, mere possession of an Alternium gem does not automatically empower its holder. Alternium also cannot return to its original form until its user's wish comes true.\n\nDuring the process of purifying eternium, the souls of fallen Counters who have turned into Shadows can be temporarily revived if Eternium dropped by said Shadows is used.§!\n"
+
+co_dark: "Dark Eternium"
+co_dark_desc: "§LEternium extracted from test subjects of the Future-At-War research lab.\n\nA very rare form of Eternium, this type is not processed due to the fact that it releases Corruption Rays. Due to the rarity, those who find this type of Eternium often consider it the price they pay to avoid something much worse. Eternium MfD is highly contaminated and unusable, but the Administration still buys them. ALthough the ones extracted from the test subjects are considered useless, unlike the naturally found counterpart.§!\n"
+
+ovs_essence: "Overseer's Essence"
+ovs_essence_desc: "§LThe essence and will of the overseer she provides with sheer effectively omnipotent power.§!\n"

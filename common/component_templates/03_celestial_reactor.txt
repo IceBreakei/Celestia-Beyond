@@ -1,0 +1,55 @@
+#utility_component_template = {
+#	key = "c"
+#	size = small
+#	icon = "GFX_ship_part_celestial_reactor"
+#	icon_frame = 1
+#	power = @destroyer_power_2
+#	resources = {
+#		category = ship_components
+#		cost = {
+#			alloys = 1200
+#		}
+#		upkeep = {
+#			energy = -100
+#		}
+#	}
+#
+#	prerequisites = { "tech_fusion_power" }
+#	component_set = "power_core"
+	# size_restriction = { destroyer crisis_destroyer offspring_destroyer }
+	# upgrades_to = "DESTROYER_COLD_FUSION_REACTOR"
+
+#	ai_weight = {
+#		weight = 2
+#	}
+#}
+
+# REACTOR BOOSTERS
+
+utility_component_template = {
+	key = "K5_CELESTIAL_REACTOR"
+	size = aux
+	icon = "GFX_ship_part_celestial_reactor"
+	icon_frame = 1
+	power = 15000
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = 2500
+		}
+	}
+	modifier = {
+		ship_speed_mult = 0.30
+		ship_evasion_mult = 0.05
+		ship_shield_regen_add_static = 50
+	}
+
+	prerequisites = { "tech_celestial_reactor" }
+	component_set = "CELESTIAL_REACTOR"
+	# upgrades_to = "K5_CELESTIAL_REACTOR" #K4_ETERNIUM_REACTOR
+
+	ai_weight = {
+		weight = 0
+	}
+}
+

@@ -1,0 +1,6 @@
+spirit_set = {
+    species_class = SPIRIT
+    portraits = {
+        "spirit"
+    }
+}

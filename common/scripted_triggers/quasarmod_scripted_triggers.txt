@@ -1,0 +1,44 @@
+# Mod Detection
+
+quasarmod_enabled = { always = yes }
+
+# AP Detection
+
+quasarmod_ap_taken = {
+    has_ascension_perk = ap_overseer_will_heavens_citadal
+}
+
+quasarmod_ap_taken_no_stellar_nsm = {
+    has_ascension_perk = ap_overseer_will_heavens_citadal
+}
+
+any_quasarmod_ap_taken = {
+    has_ascension_perk = ap_overseer_will_heavens_citadal
+}
+
+can_destroy_planet_with_QSC_ENDSINGER = {
+    optimize_memory
+    custom_tooltip = {
+        fail_text = is_your_megastructure_system
+        NOT = {
+            solar_system = {
+                has_star_flag = crisis_sphere_system@from.owner
+                any_system_megastructure = { has_megastructure_flag = crisis_sphere }
+            }
+        }
+    }
+
+    custom_tooltip = {
+        fail_text = cannot_target_empty_space
+        NOT = {
+            giga_is_empty_space = yes
+        }
+    }
+
+    custom_tooltip = {
+        fail_text = cannot_target_core_black_hole
+        NOT = {
+            quasarmod_is_core_class = yes
+        }
+    }
+}

@@ -1,0 +1,119 @@
+tech_eternium_thrusters = {
+	area = engineering
+	cost = @dfn_k4cost1
+	tier = 4
+	category = { propulsion }
+	prerequisites = { "tech_eternium" }
+	weight = 10 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_tasa
+		}
+	}
+}
+
+tech_strike_craft_scout_epf = {
+	area = engineering
+	cost = @dfn_k4cost2
+	tier = 4
+	category = { voidcraft }
+	prerequisites = { "tech_eternium" }
+	weight = 8 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_tasa
+		}
+	}
+}
+
+tech_strike_craft_bomber_epf = {
+	area = engineering
+	cost = @dfn_k4cost2
+	tier = 4
+	category = { voidcraft }
+	prerequisites = { "tech_eternium" }
+	weight = 8 # @tier5weight1
+	is_dangerous = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_tasa
+		}
+	}
+}

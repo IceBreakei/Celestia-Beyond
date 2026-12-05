@@ -1,0 +1,6 @@
+spriteType = {
+    name = "GFX_spirit_portrait"
+    texturefile = "gfx/interface/portraits/spirit.dds"
+    noOfFrames = 1
+    animationRate = 0
+}

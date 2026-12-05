@@ -1,0 +1,28 @@
+# Used In Game
+quasarcraft_spawn = {
+    set_global_flag = giga_quasarcraft_constructed
+	create_fleet = {
+		name = "Heavens Citadel"
+		settings = {
+			spawn_debris = no
+			can_change_composition = no
+			is_boss = yes
+		}
+		effect = {
+		    set_fleet_flag = quasarcraft_fleet
+			set_owner = prev
+			create_ship = {
+				name = "The Quasarcraft"
+				graphical_culture = root.from
+				random_existing_design = quasarmod_quasarcraft
+				effect = {
+					set_disable_at_health = 0.02
+					ship_event = {
+						id = quasarmod_utility.6
+					}
+				}
+			}
+		}
+	}
+}
+

@@ -1,0 +1,51 @@
+namespace = chain_lightning
+event = {
+	id = chain_lightning.1
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		exists = from
+		from = {
+			is_ship = yes
+		}
+	}
+	immediate = {
+		from = {
+			save_event_target_as = lightning_origin
+		}
+		# Chain hit up to 3 nearby enemy ships
+		lightning_origin = {
+			every_ship_in_system = {
+				limit = {
+					distance < 40
+					NOT = {
+						is_same_ship = lightning_origin
+					}
+					is_enemy = lightning_origin
+				}
+				limit = {
+					count < 4
+				}
+				add_ship_modifier = {
+					modifier = chain_lightning_burn
+					days = 3
+				}
+				# Optional: trigger lightning arc visuals via further events or FX
+				fire_event = chain_lightning.2
+			}
+		}
+	}
+}
+
+event = {
+	id = chain_lightning.2
+	hide_window = yes
+	is_triggered_only = yes
+	immediate = {
+		show_effect = {
+			location = this
+			particle = "chain_lightning_beam"			# This must match your .asset file
+			duration = 1.5
+		}
+	}
+}

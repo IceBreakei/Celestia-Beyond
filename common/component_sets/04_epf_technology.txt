@@ -1,0 +1,19 @@
+component_set = {
+	key = "ETERNIUM_AFTERBURNER"
+
+	icon = "GFX_ship_part_eternium_afterburner"
+	icon_frame = 1
+}
+component_set = {
+	key = "HEAVY_PARAGON_FIGHTER_THUNDERHAWK"
+
+	icon = "GFX_ship_part_epf_thunderhawk"
+	icon_frame = 1
+}
+
+component_set = {
+	key = "EPF_LONG_RANGE_BOMBER"
+
+	icon = "GFX_ship_part_epf_hailfire"
+	icon_frame = 1
+}

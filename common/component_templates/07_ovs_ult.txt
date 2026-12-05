@@ -1,0 +1,50 @@
+utility_component_template = {
+	key = "REACTOR_SYSTEM_GC"
+	size = small
+	icon = "GFX_ship_part_reactor_system_gc"
+	icon_frame = 1
+	power = 5000000 #5 times more powerful than regular one
+	component_set = "power_core"
+	size_restriction = { giga_gc_systemcraft }
+	ai_weight = { weight = 10000 } # fix 'normal' reactors being potentially autopicked if they are somehow valid for the systemcraft
+}
+
+
+
+
+# shields cuz im lazy
+
+utility_component_template = {
+	key = "OVERSEER_SHIELD_SYSTEM"
+	size = large
+	icon = "GFX_ship_part_overseer_shield"
+	icon_frame = 1
+	power = -1000 #fucking tempary until i can figure out reactors
+	resources = {
+		category = ship_components
+		cost = {
+			alloys = @shield_l_t7_cost
+			sr_dark_matter = @shield_l_t7_cost
+		}
+		upkeep = {
+			ovs_essence = 1
+			# co_alternium = 0.01
+		}
+	}
+	modifier = {
+		ship_shield_add = 18000000
+		ship_armor_add = 18000000
+		ship_shield_regen_add_static = 50000 #Regeneration per day
+	}
+	prerequisites = { "tech_goddess_defense_system" }
+	component_set = "OVERSEER_SHIELD_SYSTEM"
+	# upgrades_to = "LARGE_SHIELD_2"
+
+	ship_modifier = {
+		ship_shield_hardening_add = 1
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}

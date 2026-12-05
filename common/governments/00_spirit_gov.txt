@@ -1,0 +1,15 @@
+# Technocratic Dictatorship
+gov_divinity = {
+	ruler_title = RT_OVERSEER_SPIRIT
+	ruler_title_female = RT_OVERSEER_FEMALE_SPIRIT
+
+	should_force_rename = yes
+
+	possible = {
+		has_authority = auth_divinity
+	}
+
+	weight = {
+		base = @gov_civic_override_weight
+	}
+}

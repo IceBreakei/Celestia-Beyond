@@ -1,0 +1,6 @@
+component_set = {
+	key = "IMAGINARY_SLD"
+
+	icon = "GFX_ship_part_shield_imaginary"
+	icon_frame = 1
+}

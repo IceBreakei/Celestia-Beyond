@@ -1,0 +1,374 @@
+namespace = quasarmod_utility
+
+# Set quasarmod_enabled global flag
+event  = {
+    id = quasarmod_utility.1
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = quasarmod_enabled
+    }
+}
+
+# Replace Planetcraft built at the Teraforge with a version that shouldn't have the fleet splitting bug
+ship_event = {
+    id = quasarmod_utility.2
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                is_ship_size = giga_planet_behemoth
+                not = {
+                    has_ship_flag = giga_planet
+
+                }
+            }
+            create_fleet = {
+                name = "Behemoth Planetcraft"
+                settings = {
+                    spawn_debris = no
+                    #is_boss = yes
+                    can_change_composition = no
+                }
+                effect = {
+                    set_owner = prev
+                    create_ship = {
+                        name = "Behemoth Planetcraft"
+                        random_existing_design = giga_planet_behemoth
+                        effect = {
+                            set_ship_flag = random
+                            add_modifier = {
+                                modifier = printed_celestial_warship
+                                days = -1
+                            }
+                            set_name = {
+                                key = "war_planet_printed_ship_name"
+                            }
+                        }
+                    }
+                    set_formation_scale = 10
+                    set_location = {
+                        target = fromfrom
+                        distance = 20
+                        angle = 0
+                    }
+                }
+            }
+
+            delete_ship = this
+        }
+    }
+}
+
+# Monthly pulse event to remove the core mbrain flag/modifier under certain conditions - Optimized code, buildings now check for modifier which is cleared on planet ownership change, no longer need to check for/remove flag
+# country_event = {
+#     id = quasarmod_utility.3
+#     hide_window = yes
+#     is_triggered_only = yes
+#
+#     immediate = {
+#         every_owned_planet = {
+#             if = {
+#                 limit = {
+#                     OR = {
+#                         owner = { not = { any_owned_megastructure = { is_megastructure_type = matrioshka_brain_5_core} } }
+#                         NOR = {
+#                             has_building = building_giga_matrioshka_brain_uplink_research
+#                             has_building = building_giga_matrioshka_brain_uplink_unity
+#                             has_building = building_giga_matrioshka_brain_uplink_sanctuary
+#                             has_building = building_giga_matrioshka_brain_uplink_entertainment
+#                             has_building = building_giga_matrioshka_brain_uplink_training
+#                             has_building = building_giga_matrioshka_brain_uplink_diplomacy
+#                             has_building = building_giga_matrioshka_brain_uplink_hell
+#                             has_building = building_giga_matrioshka_brain_uplink_livestock
+#                             has_building = building_giga_matrioshka_brain_uplink_amalgamation
+#                             has_building = building_giga_matrioshka_brain_uplink_foundry
+#                             has_building = building_giga_matrioshka_brain_uplink_factory
+#                             has_building = building_giga_matrioshka_brain_uplink_refinery
+#                             has_building = building_giga_matrioshka_brain_uplink_anti_deviancy
+#                             has_building = building_giga_matrioshka_brain_uplink_robot
+#                             has_building = building_giga_matrioshka_brain_uplink_virtual  }
+#                     }
+#                     is_colony = yes
+#                 }
+#                 remove_modifier = quasarmod_connected_to_core_mbrain_mod
+#                 remove_planet_flag = connected_to_core_mbrain
+#             }
+#         }
+#     }
+# }
+
+# Harvesting Complete - turn Quasar into inactive SMBH
+planet_event = {
+    id = quasarmod_utility.4
+    is_triggered_only = yes
+    hide_window = yes
+
+    immediate = {
+        convert_to_inactive_core = yes
+
+        space_owner = {
+            country_event = {
+                id = quasarmod_dialogue.202
+            }
+        }
+    }
+}
+
+# Harvesting Complete - turn inactive SMBH into Quasar
+planet_event = {
+    id = quasarmod_utility.5
+    is_triggered_only = yes
+    hide_window = yes
+
+    immediate = {
+        convert_to_hyperquasar = yes
+
+        space_owner = {
+            country_event = {
+                id = quasarmod_dialogue.102
+            }
+        }
+    }
+}
+
+# Set Quasarcraft Lives Variable
+ship_event = {
+    id = quasarmod_utility.6
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        save_global_event_target_as = quasarcraft_owner
+        set_variable = {
+            which = qsc_ship_life_count
+            value = 200
+        }
+    }
+}
+
+# Destroy Quasarcraft if no lives
+ship_event = {
+    id = quasarmod_utility.7
+    hide_window = yes
+    is_triggered_only = yes
+
+    trigger = {
+        is_ship_size = quasarmod_quasarcraft
+        check_variable = {
+            which = qsc_ship_life_count
+            value > 0
+        }
+    }
+
+    immediate = {
+        if = {
+            limit = {
+                check_variable = {
+                    which = qsc_ship_life_count
+                    value > 0
+                }
+            }
+            repair_ship = yes
+            set_disabled = no
+            subtract_variable = {
+                which = qsc_ship_life_count
+                value = 1
+            }
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = qsc_ship_life_count
+                    value = 0
+                }
+            }
+            solar_system = {
+                star = {
+                    save_event_target_as = qsc_destroyed_here
+                }
+            }
+            quasarcraft_destruction_effects = yes
+            destroy_ship = ROOT
+            root.owner = {
+                country_event = { id = qsc_destroyed.1 }
+            }
+        }
+    }
+}
+
+# Quasarcraft Wormhole Stuff
+ship_event = {
+    id = quasarmod_utility.8
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = { is_ship_size = quasarcraft_wormhole }
+            destroy_ship = ROOT
+            change_variable = {
+                which = qsc_wormholes_count
+                value = -1
+            }
+        }
+    }
+}
+
+# Quasarcraft add 12 lives per year (not done monthly since i'm not sure how performance intensive it would be)
+country_event = {
+    id = quasarmod_utility.9
+    hide_window = yes
+    is_triggered_only = yes
+
+    trigger = {
+        any_owned_ship = {
+            is_ship_size = quasarmod_quasarcraft
+        }
+    }
+
+    immediate = {
+        every_owned_ship = {
+            if = {
+                limit = {
+                    is_ship_size = quasarmod_quasarcraft
+                }
+                if = {
+                    limit = {
+                        check_variable = {
+                            which = qsc_ship_life_count
+                            value < 200
+                        }
+                    }
+                    change_variable = {
+                        which = qsc_ship_life_count
+                        value = 12
+                    }
+                }
+            }
+        }
+    }
+}
+
+# Save the qsc as an event target when using the endsinger, there's probably a better way to do this but it's what i thought of first
+planet_event = {
+    id = quasarmod_utility.10
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        save_global_event_target_as = planet_targeted_by_endsinger
+        from = {
+            save_global_event_target_as = quasarcraft_using_endsinger
+            owner = {
+                save_global_event_target_as = player_firing_endsinger
+            }
+        }
+    }
+}
+
+
+# Pretty much a duplicate of the base aeternum event with a few changes so i don't have to overwrite the base one
+country_event = {
+    id = quasarmod_utility.11
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        remove_global_flag = aeternum_awakening_ongoing
+        set_global_flag = aeternum_vanquished
+        event_target:birch_aeternum = { destroy_country = yes }
+        every_country = {
+            country_event = { id = quasarmod_dialogue.4 }
+            clear_aet_intel_modifier = yes
+        }
+        every_megastructure = {
+            limit = {
+                OR = {
+                    is_megastructure_type = aeternum_forge_0
+                    is_megastructure_type = aeternum_forge_1
+                }
+            }
+            planet = {
+                remove_planet_flag = has_aeternite_forge
+                giga_clear_has_mega_flag = { MEGA = prev }
+            }
+            remove_megastructure = THIS
+        }
+        event_target:aeternite_conqueror = { #Achievement
+            if = {
+                limit = {
+                    NOT = { has_global_flag = giga_achievements_disabled }
+                    NOT = {
+                        has_country_flag = giga_achievement_aet1
+                    }
+                    NOR = {
+                        has_global_flag = giga_core_aeternum_2
+                        has_global_flag = giga_core_aeternum_3
+                    }
+                }
+                set_country_flag = giga_achievement_aet1
+                set_timed_country_flag = { flag = giga_achievement_aet1_notification days = 30 }
+                giga_achievement_sound = yes
+            }
+            if = {
+                limit = {
+                    NOT = { has_global_flag = giga_achievements_disabled }
+                    NOT = {
+                        has_country_flag = giga_achievement_aet2
+                    }
+                    has_global_flag = giga_core_aeternum_2
+                }
+                set_country_flag = giga_achievement_aet1
+                set_country_flag = giga_achievement_aet2
+                set_timed_country_flag = { flag = giga_achievement_aet2_notification days = 30 }
+                giga_achievement_sound = yes
+            }
+            if = {
+                limit = {
+                    NOT = { has_global_flag = giga_achievements_disabled }
+                    NOT = {
+                        has_country_flag = giga_achievement_aet3
+                    }
+                    OR = {
+                        has_global_flag = giga_core_aeternum_3
+                        has_global_flag = giga_core_aeternum_4
+                    }
+                }
+                set_country_flag = giga_achievement_aet1
+                set_country_flag = giga_achievement_aet2
+                set_country_flag = giga_achievement_aet3
+                set_timed_country_flag = { flag = giga_achievement_aet3_notification days = 30 }
+                giga_achievement_sound = yes
+            }
+            if = {
+                limit = {
+                    NOT = { has_global_flag = giga_achievements_disabled }
+                    has_global_flag = premature_aeternum_awakening
+                }
+                set_country_flag = giga_achievement_aet5
+                set_timed_country_flag = { flag = giga_achievement_aet5_notification days = 30 }
+                giga_achievement_sound = yes
+            }
+        }
+    }
+}
+
+event = {
+    id = quasarmod_utility.12
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = {
+                stellar_manip_is_active = no
+            }
+            set_global_flag = stellar_manip_manipulator_disabled
+            set_global_flag = stellar_manip_assembler_disabled
+            set_global_flag = stellar_manip_o_systemcraft_disabled
+        }
+    }
+}

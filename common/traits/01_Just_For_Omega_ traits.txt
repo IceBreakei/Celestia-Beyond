@@ -1,0 +1,80 @@
+trait_omega_yes = {
+	cost = 8
+	category = normal
+	randomized = no
+	potential_crossbreeding_chance = 0
+	initial = yes
+	leader_age_min = 69
+	leader_age_max = 96
+	species_potential_add = {
+		can_do_advanced_gene_modding = no
+	}
+	species_possible_remove = {
+		always = no
+	}
+	species_possible_merge_remove = {
+		always = no
+	}
+	potential_crossbreeding_chance = 0
+	allowed_archetypes = {
+		BIOLOGICAL
+		LITHOID
+		MACHINE
+		ROBOT
+	}
+	species_class = {
+		HUM
+	}
+	modifier = {
+		planet_jobs_upkeep_mult = -0.8
+		planet_pops_upkeep_mult = 1.6
+		pop_growth_speed = -0.3
+	}
+	species_possible_add = {
+		always = no
+	}
+	opposites = {
+		trait_spirit_check
+	}
+	ai_weight = {
+		weight = 0
+	}
+}
+
+trait_its_a_challenge_good_luck = {
+	cost = -10
+	category = normal
+	randomized = no
+	potential_crossbreeding_chance = 0
+	initial = yes
+	species_potential_add = {
+		can_do_advanced_gene_modding = no
+	}
+	species_possible_remove = {
+		always = no
+	}
+	species_possible_merge_remove = {
+		always = no
+	}
+	potential_crossbreeding_chance = 0
+	allowed_archetypes = {
+		BIOLOGICAL
+		LITHOID
+		MACHINE
+		ROBOT
+	}
+	species_class = {
+		HUM
+	}
+	modifier = {
+		pop_happiness = -0.7
+	}
+	species_possible_add = {
+		always = yes
+	}
+	opposites = {
+	}
+	ai_weight = {
+		weight = 0
+	}
+}

@@ -1,0 +1,255 @@
+# eternium
+
+building_eternium_1 = {
+	base_buildtime = @b1_time
+	category = manufacturing
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		OR = {
+			owner = {
+				is_ai = no
+			}
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			AND = {
+				exists = owner
+				owner = {
+					is_ai = yes
+				}
+				has_any_industry_district = no
+			}
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_civic = civic_epf
+			}
+		}
+		modifier = {
+			planet_counter_co_eternium_produces_add = 4
+			planet_counter_food_upkeep_add = 4
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				NOT = {
+					has_civic = civic_epf
+				}
+			}
+		}
+		modifier = {
+			planet_counter_co_eternium_produces_add = 1
+			planet_counter_food_upkeep_add = 2
+		}
+	}
+
+	planet_modifier = {
+		job_counter_add = @dfn_job_amt4
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = @b1_minerals
+		}
+		upkeep = {
+			energy = @epf_k4_upkeep2
+		}
+	}
+
+	upgrades = {
+		building_eternium_2
+	}
+
+	prerequisites = {
+		tech_eternium
+	}
+}
+
+building_eternium_2 = {
+	base_buildtime = @b1_time
+	category = manufacturing
+	can_build = no
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		OR = {
+			owner = {
+				is_ai = no
+			}
+			has_civic = civic_epf
+			has_origin = origin_divine_federation
+		}
+	}
+
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			AND = {
+				exists = owner
+				owner = {
+					is_ai = yes
+				}
+				has_any_industry_district = no
+			}
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_civic = civic_epf
+			}
+		}
+		modifier = {
+			planet_counter_co_eternium_produces_add = 4
+			planet_counter_co_quartz_produces_add = 3
+			planet_counter_co_alternium_produces_add = 0.1
+			planet_counter_minerals_upkeep_add = 8
+			planet_counter_food_upkeep_add = 4
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				NOT = {
+					has_civic = civic_epf
+				}
+			}
+		}
+		modifier = {
+			planet_counter_co_eternium_produces_add = 3
+			planet_counter_co_quartz_produces_add = 2
+			planet_counter_food_upkeep_add = 4
+		}
+	}
+
+	planet_modifier = {
+		job_counter_add = @dfn_job_amt5
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = @b2_minerals
+		}
+		upkeep = {
+			energy = @epf_k4_upkeep3
+		}
+	}
+
+	prerequisites = {
+		tech_overseer_production
+	}
+}
+
+
+
+# building_eternium_1 = {
+# 	base_buildtime = 240
+# 	catagory = manufacturing
+# 	potential = {
+# 		NOR = {
+# 			has_modifier = resort_colony
+# 			has_modifier = slave_colony
+# 		}
+# 		OR = {
+# 			has_origin = origin_divine_federation
+# 			has_civic = civic_epf
+# 		}
+# 	}
+
+
+# 	upgrades = {
+# 		building_eternium_2
+# 	}
+# 	prerequisites = {
+# 		tech_overseer_will
+# 	}
+# 	resources = {
+# 		category = planet_buildings
+# 		cost = {
+# 			minerals = @ai_building2
+# 			energy = @ai_building1
+# 		}
+# 		upkeep = {
+# 			energy = @epf_k4_upkeep3
+# 			alloys = @ai_k2_upkeep1
+# 		}
+# 		produces = {
+# 			co_eternium = 0.05
+# 			co_quartz = 0.04
+# 			co_shadow = 0.03
+# 			co_alternium = 0.02
+# 			co_dark = 0.01
+# 		}
+# 	}
+# }
+
+# building_eternium_2 = {
+# 	base_buildtime = @b3_time
+# 	can_build = no
+# 	catagory = manufacturing
+# 	potential = {
+# 		NOR = {
+# 			has_modifier = resort_colony
+# 			has_modifier = slave_colony
+# 		}
+# 		OR = {
+# 			has_origin = origin_divine_federation
+# 			has_civic = civic_epf
+# 		}
+# 	}
+
+# 	allow = {
+# 		has_upgraded_capital = yes
+# 	}
+
+# 	prerequisites = {
+# 		tech_overseer_will
+# 	}
+# 	resources = {
+# 		category = planet_buildings
+# 		cost = {
+# 			minerals = @ai_building3
+# 			energy = @ai_building5
+# 		}
+# 		upkeep = {
+# 			energy = @epf_k4_upkeep4
+# 			alloys = @ai_k2_upkeep2
+# 		}
+# 		produces = {
+# 			co_eternium = 0.5
+# 			co_quartz = 0.4
+# 			co_shadow = 0.3
+# 			co_alternium = 0.2
+# 			co_dark = 0.1
+# 		}
+# 	}
+# }
+
+

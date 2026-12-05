@@ -1,0 +1,399 @@
+tech_tactical_air_shock_army = {
+	area = society
+	cost = @dfn_k3cost2
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 10
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_jack_hammer = {
+	area = physics
+	cost = @dfn_k3cost3
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 1 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 10
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_pdc = {
+	area = engineering
+	cost = @dfn_k3cost1
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_strike_craft_scout_tasa = {
+	area = engineering
+	cost = @dfn_k3cost2
+	tier = 3
+	category = { voidcraft }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_strike_craft_bomber_tasa = {
+	area = engineering
+	cost = @dfn_k3cost2
+	tier = 3
+	category = { voidcraft }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = no
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_phaser_emplacement = {
+	area = physics
+	cost = @dfn_k3cost3
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_railgun_emplacement = {
+	area = engineering
+	cost = @dfn_k3cost3
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_light_railgun = {
+	area = engineering
+	cost = @dfn_k3cost1
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_heavy_railgun = {
+	area = engineering
+	cost = @dfn_k3cost2
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}
+
+tech_crylectro_lightning = {
+	area = physics
+	cost = @dfn_k3cost3
+	tier = 3
+	category = { particles }
+	prerequisites = { "tech_destroyers" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_tasa
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 1.25
+			has_ethic = ethic_militarist
+		}
+		modifier = {
+			factor = 1.5
+			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = @ap_technological_ascendancy_rare_tech
+			has_ascension_perk = ap_technological_ascendancy
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+	}
+}

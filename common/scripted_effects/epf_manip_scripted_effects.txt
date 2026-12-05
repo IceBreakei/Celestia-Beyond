@@ -1,0 +1,19 @@
+stellar_manip_o_system_craft = {
+    create_fleet = {
+        name = "Titanic Gravacraft"
+        settings = {
+            spawn_debris = no
+            can_change_composition = no
+            is_boss = yes
+        }
+        effect = {
+            set_owner = prev
+            create_ship = {
+                name = "Titanic Gravacraft"
+                graphical_culture = root.from
+                random_existing_design = giga_gc_systemcraft
+            }
+        }
+    }
+}
+

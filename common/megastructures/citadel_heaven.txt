@@ -1,0 +1,260 @@
+###########################
+# Non QSO-Upgrade Version #
+###########################
+
+#Construction site
+quasarcraft_0 = {
+	entity = "giga_consite_7_7_entity"
+	construction_entity = "giga_consite_7_7_entity"
+	icon = "GFX_quasarcraft_0_build_icon"
+	entity_offset = { x = -150 y = -7 }
+	prerequisites = { tech_overseer_will }
+	show_prereqs = no
+	place_entity_on_planet_plane = no
+	portrait = GFX_megastructure_construction_background
+
+	build_time = 1800
+	resources = {
+		category = giga_gigastructures
+		cost = {
+			alloys = 100000
+			influence = 300
+			unity = @giga_tera_start_unity_cost
+		}
+		upkeep = { energy = 5 }
+	}
+
+	potential = {
+		has_ascension_perk = ap_overseer_will_heavens_citadal
+		has_technology = tech_overseer_will
+	}
+
+	possible = {
+		custom_tooltip = { fail_text = "requires_inside_border"					is_inside_border = from }
+		custom_tooltip = { fail_text = "requires_surveyed_system"					giga_system_is_surveyed = yes }
+	}
+
+	outliner_trigger = {
+		exists = owner
+		NOT = { has_megastructure_flag = giga_outliner_hidden_by_@owner }
+	}
+
+	placement_rules = {
+		planet_possible = {
+			custom_tooltip = { fail_text = "requires_no_anomaly"					has_anomaly = no }
+			custom_tooltip = { fail_text = "requires_quasar_fail_tooltip"			is_planet_class = pc_neutron_star }
+			custom_tooltip = { fail_text = "requires_no_existing_megastructure" 	planet_has_no_megastructure = yes }
+		}
+	}
+
+	ai_weight = { factor = 0 }
+
+	on_build_complete = {
+		save_event_target_as = giga_system
+		set_global_flag = quasarcraft_construction
+		set_asteroid_belt = { radius = 0 }
+		fromfrom.planet = {
+			save_event_target_as = giga_planet
+			if = { limit = { exists = orbital_station } orbital_station = { dismantle = yes } }
+			set_planet_flag = megastructure
+			set_planet_flag = has_megastructure
+			set_planet_flag = cant_build_here
+			set_planet_flag = cant_target_this_planet
+
+		}
+		from = {
+			country_event = { id = quasarmod_megastage_dialogue.401 }	# Notification
+		}
+	}
+}
+
+#Superstructure
+quasarcraft_1 = {
+	entity = "quasarcraft_1_entity"
+	construction_entity = "quasarcraft_1_construction_entity"
+	portrait = "GFX_mega_qsc_bg"
+	upgrade_from = {
+		quasarcraft_0
+	}
+
+	build_time = 3600
+	resources = {
+		category = giga_gigastructures
+		cost = {
+			# alloys = 1250000
+			alloys = 1000000
+			unity = @giga_tera_unity_cost
+		}
+		upkeep = { alloys = 50 }
+	}
+
+	potential = {
+		has_ascension_perk = ap_overseer_will_heavens_citadal
+	}
+
+	prerequisites = {
+		tech_overseer_will
+	}
+
+	outliner_trigger = {
+		exists = owner
+		NOT = { has_megastructure_flag = giga_outliner_hidden_by_@owner }
+	}
+
+	on_build_complete = {
+        from = {
+			country_event = { id = quasarmod_megastage_dialogue.402 }	# Notification
+		}
+		fromfrom.planet = {
+			set_planet_entity = { entity = "quasar_small_disk_no_jets" }
+		}
+	}
+}
+
+#Halo
+quasarcraft_2 = {
+	entity = "quasarcraft_2_entity"
+	construction_entity = "quasarcraft_2_construction_entity"
+	portrait = "GFX_mega_qsc_bg"
+	upgrade_from = { quasarcraft_1 }
+
+	build_time = 4800
+	resources = {
+		category = giga_gigastructures
+		cost = {
+			# alloys = 1500000
+			alloys = 1000000
+			volatile_motes = 2500
+			exotic_gases = 2500
+			rare_crystals = 2500
+			unity = @giga_tera_unity_cost
+		}
+		upkeep = { alloys = 100 }
+	}
+
+	potential = {
+		has_ascension_perk = ap_overseer_will_heavens_citadal
+	}
+
+	prerequisites = {
+		tech_overseer_will
+	}
+
+	outliner_trigger = {
+		exists = owner
+		NOT = { has_megastructure_flag = giga_outliner_hidden_by_@owner }
+	}
+
+	on_build_complete = {
+        from = {
+			country_event = { id = quasarmod_megastage_dialogue.403 }	# Notification
+		}
+		fromfrom.planet = {
+			set_planet_size = 3
+			save_event_target_as = giga_planet
+		}
+	}
+}
+
+#Armaments Ring
+quasarcraft_3 = {
+	entity = "quasarcraft_3_entity"
+	construction_entity = "quasarcraft_3_construction_entity"
+	portrait = "GFX_mega_qsc_bg"
+	upgrade_from = { quasarcraft_2 }
+
+	build_time = 5400
+	resources = {
+		category = giga_gigastructures
+		cost = {
+			# alloys = 1750000
+			alloys = 1000000
+			volatile_motes = 5000
+			exotic_gases = 5000
+			rare_crystals = 5000
+			unity = @giga_tera_unity_cost
+		}
+		upkeep = { alloys = 250 }
+	}
+
+	potential = {
+		has_ascension_perk = ap_overseer_will_heavens_citadal
+	}
+
+	prerequisites = {
+		tech_overseer_will
+	}
+
+	outliner_trigger = {
+		exists = owner
+		NOT = { has_megastructure_flag = giga_outliner_hidden_by_@owner }
+	}
+
+	on_build_complete = {
+        from = {
+			country_event = { id = quasarmod_megastage_dialogue.404 }	# Notification
+		}
+		fromfrom.planet = {
+			save_event_target_as = giga_planet
+		}
+	}
+}
+
+#EHOF/Finished
+quasarcraft_4 = {
+	entity = "quasarcraft_4_entity"
+	construction_entity = "quasarcraft_4_construction_entity"
+	portrait = "GFX_mega_qsc_bg"
+	upgrade_from = { quasarcraft_3 }
+
+	build_time = 7200
+	resources = {
+		category = giga_gigastructures
+		cost = {
+			# alloys = 2000000
+			alloys = 1000000
+			volatile_motes = 7500
+			exotic_gases = 7500
+			rare_crystals = 7500
+			unity = @giga_tera_unity_cost
+		}
+		# No upkeep since it automatically turns into the ship
+	}
+
+	potential = {
+		has_ascension_perk = ap_overseer_will_heavens_citadal
+	}
+
+	prerequisites = {
+		tech_overseer_will
+	}
+
+	outliner_trigger = {
+		exists = owner
+		NOT = { has_megastructure_flag = giga_outliner_hidden_by_@owner }
+	}
+
+	on_build_start = {
+		from = { remove_country_flag = quasarcraft_crew_acquired }
+	}
+
+	on_build_complete = {
+		star = { change_pc = pc_giga_empty_space }
+		set_star_class = sc_empty_space
+		from = {
+		    country_event = { id = quasarmod_megastage_dialogue.406 }
+		}
+
+		fromfrom = {
+			quasarcraft_spawn = yes
+			planet = {
+				save_event_target_as = giga_planet
+			}
+		}
+
+		last_created_fleet = { set_location = fromfrom }
+		remove_megastructure = fromfrom
+	}
+}
+
+

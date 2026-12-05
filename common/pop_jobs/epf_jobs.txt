@@ -1,0 +1,62 @@
+counter = {
+    category = specialist
+    icon = counter
+    clothes_texture_index = 3
+
+    possible_pre_triggers = {
+        has_owner = yes
+        is_being_purged = no
+        is_being_assimilated = no
+    }
+
+    possible_precalc = can_fill_specialist_job
+
+    possible = {
+        hidden_trigger = { exists = owner }
+        owner = {
+            is_gestalt = no
+        }
+    }
+
+    resources = {
+        category = planet_counter
+        produces = {
+            co_eternium = 4
+            co_quartz = 0
+            co_shadow = 0.2
+            co_alternium = 0.01
+            co_dark = 0.01
+        }
+        upkeep = {
+            minerals = 2
+            alloys = 1
+            unity = 0.5
+        }
+        produces = {
+            trigger = {
+                planet = { owner = { has_technology = tech_overseer_will } }
+            }
+            co_alternium = 0.01
+        }
+    }
+
+    pop_modifier = {
+        happiness = 0.05
+    }
+
+    weight = {
+        weight = @specialist_job_weight
+        modifier = {
+            factor = 3
+            has_civic = civic_epf
+        }
+        modifier = {
+            factor = 5
+            has_job = counter
+        }
+        modifier = {
+            factor = 5
+            has_trait = trait_epf
+        }
+    }
+}

@@ -1,0 +1,47 @@
+# K1 100000
+# K2 200000
+# K3 400000
+# K4 800000
+# K5 1600000
+# K6 3200000
+
+# K1 Technology 16 000
+
+@dfn_k1cost1 = 56000
+@dfn_k1cost2 = 64000
+@dfn_k1cost3 = 72000
+
+# K2 Technology 32 000
+
+@dfn_k2cost1 = 104000
+@dfn_k2cost2 = 136000
+@dfn_k2cost3 = 168000
+
+# K3 Technology 64 000
+
+@dfn_k3cost1 = 232000
+@dfn_k3cost2 = 296000
+@dfn_k3cost3 = 360000
+
+# K4 Technology increase 128 000
+
+@dfn_k4cost1 = 488000
+@dfn_k4cost2 = 616000
+@dfn_k4cost3 = 744000
+@dfn_k4cost4 = 872000
+
+# K5 Technology increase 256 000
+
+@dfn_k5cost1 = 1000000
+@dfn_k5cost2 = 1256000
+@dfn_k5cost3 = 1512000
+
+# K6 Technology increase 512 000
+
+@dfn_k6cost1 = 2000000
+@dfn_k6cost2 = 2512000
+@dfn_k6cost3 = 3024000
+
+# Overseer Will increase by 1024000
+
+@dfn_ovsCost = 4000000

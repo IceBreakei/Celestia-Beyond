@@ -1,0 +1,89 @@
+trait_tdolls = {
+	cost = 0
+	category = normal
+	randomized = no
+	potential_crossbreeding_chance = 0
+	initial = no
+	valid_for_all_ethics = no
+	allowed_ethics = {
+		ethic_militarist
+		ethic_fanatic_militarist
+	}
+	species_potential_add = {
+		can_do_advanced_gene_modding = no
+	}
+	species_possible_remove = {
+		always = no
+	}
+	species_possible_merge_remove = {
+		always = no
+	}
+	potential_crossbreeding_chance = 0
+	allowed_archetypes = {
+		ROBOT
+		MACHINE
+	}
+	species_class = {
+		HUM
+	}
+	modifier = {
+		all_technology_research_speed = -0.5
+		army_damage_mult = 3
+		army_health = 3.75
+		species_empire_size_mult = -0.8
+		armies_upkeep_mult = 0.2
+	}
+	opposites = {
+		trait_adolls
+	}
+	ai_weight = {
+		weight = 0
+	}
+}
+
+trait_adolls = {
+	cost = 0
+	category = normal
+	randomized = no
+	potential_crossbreeding_chance = 0
+	initial = no
+	allowed_ethics = {
+		ethic_materialist
+		ethic_fanatic_materialist
+	}
+	species_potential_add = {
+		can_do_advanced_gene_modding = no
+	}
+	species_possible_remove = {
+		always = no
+	}
+	species_possible_merge_remove = {
+		always = no
+	}
+	potential_crossbreeding_chance = 0
+	allowed_archetypes = {
+		ROBOT
+		MACHINE
+	}
+	species_class = {
+		HUM
+	}
+	modifier = {
+		planet_jobs_produces_mult = 2
+		planet_jobs_worker_exotic_gases_produces_mult = 1
+		planet_pops_upkeep_mult = -0.1
+		pop_growth_speed = 3
+		species_empire_size_mult = -0.8
+		country_unity_produces_mult = 0.3
+		planet_jobs_minerals_produces_mult = 0.4
+		planet_jobs_alloys_produces_mult = 0.4
+		planet_jobs_consumer_goods_produces_mult = 0.4
+		planet_jobs_food_produces_mult = 0.4
+	}
+	opposites = {
+		trait_tdolls
+	}
+	ai_weight = {
+		weight = 0
+	}
+}

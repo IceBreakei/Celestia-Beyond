@@ -1,0 +1,23 @@
+namespace = dfn_overseer
+country_event = {
+	id = dfn_overseer.1
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		has_origin = origin_divine_federation
+		is_ai = no
+	}
+	immediate = {
+		FROMFROM = {
+			leader = {
+				save_event_target_as = ruler
+			}
+			solar_system = {
+				save_event_target_as = system
+			}
+		}
+	}
+	leader = {
+		add_trait = trait_dfn_overseer
+	}
+}

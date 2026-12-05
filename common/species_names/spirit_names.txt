@@ -1,0 +1,9 @@
+SPIRIT = {
+	spirit = {
+		name = Spirit
+		plural = Spirits
+		home_planet = "Millennium"
+		home_system = Trident
+		name_list = "HUM1"
+	}
+}

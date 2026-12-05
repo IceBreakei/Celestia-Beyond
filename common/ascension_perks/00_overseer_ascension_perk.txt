@@ -1,0 +1,48 @@
+ap_overseer_will_heavens_citadal = {
+	modifier = {
+		country_megastructure_build_cap_add = 1
+		megastructure_build_speed_mult = 1
+		country_resource_max_add = 250000
+		country_government_civic_points_add = 3
+		country_occupation_armies_add = 30
+	}
+	possible = {
+		OR = {
+			custom_tooltip = {
+				fail_text = "requires_ap_gigastructural_constructs"
+				has_gigastructural_constructs = yes
+			}
+			has_origin = origin_divine_federation
+		}
+	}
+	potential = {
+		host_has_dlc = Utopia
+		is_ai = no
+		NOT = {
+			has_ascension_perk = ap_overseer_will_heavens_citadal
+		}
+		OR = {
+			has_civic = civic_core
+			has_origin = origin_divine_federation
+			has_authority = auth_divinity
+			custom_tooltip = {  #change requirement to celestial armada later
+				fail_text = "requires_ap_gigastructural_constructs"
+				ap_celestial_printing = yes
+			}
+		}
+	}
+	on_enabled = {
+		hidden_effect = {
+			#if = { limit = { NOT = { has_technology = tech_smbh_manipulator } } add_research_option = tech_smbh_manipulator }
+			if = {
+				limit = {
+					NOT = {
+						has_technology = tech_overseer_will
+					}
+				}
+				add_research_option = tech_overseer_will
+			}
+		}
+	}
+	icon = "GFX_ap_overseer_will_heavens_citadal"
+}

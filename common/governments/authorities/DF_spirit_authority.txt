@@ -1,0 +1,35 @@
+auth_divinity = {
+	election_type = oligarchic
+	has_agendas = yes
+	can_reform = no
+	ruler_council_position = councilor_ruler_dictatorial
+
+	possible = {
+		origin = {
+			NOT = {
+				text = origin_legendary_leader_no_gov_change
+				value = origin_legendary_leader_imperial
+			}
+		}
+	}
+
+	traits = {
+		trait = trait_spirit_check
+	}
+
+	random_weight = {
+		base = 0
+	}
+
+	country_modifier = {
+		leaders_upkeep_mult = -0.5
+		councilor_ruler_dictatorial_exp_gain = 0.25
+		country_engineering_tech_research_speed = 0.2
+		country_physics_tech_research_speed = 0.2
+	}
+
+	tags = {
+		AUTHORITY_SUCCESSION_TYPE
+		AUTHORITY_DICTATORIAL_SUCCESSION
+	}
+}

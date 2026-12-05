@@ -1,0 +1,30 @@
+# aperture industries upkeep
+
+@ai_k2_upkeep0 = 5
+@ai_k2_upkeep1 = 10
+@ai_k2_upkeep2 = 15
+@ai_k2_upkeep3 = 30
+
+@epf_k4_upkeep1 = 20
+@epf_k4_upkeep2 = 30
+@epf_k4_upkeep3 = 40
+@epf_k4_upkeep4 = 50
+
+@ai_building1 = 1000
+@ai_building2 = 2000
+@ai_building3 = 3000
+@ai_building4 = 4000
+@ai_building5 = 5000
+
+@faw_building1 = 1500
+@faw_building2 = 2500
+@faw_building3 = 3500
+
+@ai_building15 = 15000
+
+@dfn_job_amt1 = 100
+@dfn_job_amt2 = 200
+@dfn_job_amt3 = 300
+@dfn_job_amt4 = 400
+@dfn_job_amt5 = 500
+@dfn_job_amt6 = 600

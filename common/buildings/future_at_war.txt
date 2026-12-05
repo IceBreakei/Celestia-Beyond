@@ -1,0 +1,200 @@
+building_paragonian_research_facility_1 = {
+	base_buildtime = @b2_time
+	category = research
+	empire_limit = {
+		base = 1
+		modifier = {
+			mult = -1
+			has_civic = civic_tasa
+		}
+	}
+	potential = {
+		exists = owner
+		owner = {
+			OR = {
+				has_civic = civic_tasa
+				has_origin = origin_divine_federation
+			}
+		}
+	}
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+	}
+	allow = {
+		has_upgraded_capital = yes
+	}
+	upgrades = {
+		building_paragonian_research_facility_2
+	}
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = @b2_minerals
+			co_quartz = @faw_building1
+		}
+		upkeep = {
+			energy = @epf_k4_upkeep2
+			co_eternium = @b2_rare_upkeep
+		}
+		produces = {
+			physics_research = 100
+			society_research = 100
+			engineering_research = 100
+		}
+	}
+	country_modifier = {
+		all_technology_research_speed = 0.04
+	}
+	planet_modifier = {
+		job_faw_head_researcher_add = 300
+		mod_planet_researchers_physics_research_produces_add = 5
+		mod_planet_researchers_engineering_research_produces_add = 5
+		mod_planet_researchers_society_research_produces_add = 5
+	}
+	prerequisites = {
+		tech_eternium
+	}
+	triggered_desc = {
+		text = job_head_researcher_effect_desc
+	}
+}
+
+building_paragonian_research_facility_2 = {
+	base_buildtime = @b4_time
+	category = research
+	can_build = no
+	empire_limit = {
+		base = 1
+		modifier = {
+			mult = -1
+			has_civic = civic_tasa
+		}
+	}
+	potential = {
+		exists = owner
+		owner = {
+			OR = {
+				has_civic = civic_tasa
+				has_origin = origin_divine_federation
+			}
+		}
+	}
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+	}
+	allow = {
+		has_major_upgraded_capital = yes
+	}
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = @b2_minerals
+			co_quartz = @faw_building3
+		}
+		upkeep = {
+			energy = @epf_k4_upkeep4
+			co_eternium = @b3_rare_upkeep
+		}
+		produces = {
+			physics_research = 150
+			society_research = 150
+			engineering_research = 150
+			co_dark = 0.1
+		}
+	}
+	country_modifier = {
+		country_scientist_cap_add = 1
+		all_technology_research_speed = 0.08
+	}
+	planet_modifier = {
+		job_faw_head_researcher_add = 400
+		mod_planet_researchers_physics_research_produces_add = 10
+		mod_planet_researchers_engineering_research_produces_add = 10
+		mod_planet_researchers_society_research_produces_add = 10
+	}
+	inline_script = {
+		script = jobs/researchers_add
+		AMOUNT = 200
+	}
+	# 	inline_script = {
+	# 	script = jobs/physicists_add
+	# 	AMOUNT = 200
+	# }
+	# 	inline_script = {
+	# 	script = jobs/biologists_add
+	# 	AMOUNT = 200
+	# }
+	# 	inline_script = {
+	# 	script = jobs/engineers_add
+	# 	AMOUNT = 200
+	# }
+	prerequisites = {
+		tech_overseer_production
+	}
+	triggered_desc = {
+		text = job_head_researcher_effect_desc
+	}
+}
+
+building_unity_overseer = {
+	base_buildtime = 520
+	category = unity
+	potential = {
+		exists = owner
+		owner = {
+			OR = {
+				has_civic = civic_tasa
+				has_origin = origin_divine_federation
+			}
+		}
+	}
+	destroy_trigger = {
+		exists = owner
+		owner = {
+			OR = {
+				is_regular_empire = no
+				is_spiritualist = yes
+				has_make_spiritualist_perk = yes
+			}
+		}
+	}
+	triggered_planet_modifier = {
+		job_politician_add = 400
+		job_bureaucrat_add = 800
+		planet_bureaucrats_unity_produces_add = 6
+		planet_administrators_unity_produces_add = 10
+		planet_jobs_unity_produces_add = 4
+	}
+	triggered_desc = {
+		text = job_politician_effect_desc
+	}
+	country_modifier = {
+		country_unity_produces_mult = 0.02
+	}
+	prerequisites = {
+		tech_overseer_production
+	}
+	resources = {
+		category = planet_buildings
+		cost = {
+			minerals = @ai_building2
+			energy = @ai_building1
+			co_quartz = @ai_building4
+		}
+		upkeep = {
+			co_alternium = 0.03
+			co_dark = 0.02
+			energy = @ai_k2_upkeep1
+		}
+		produces = {
+			unity = 3200
+		}
+	}
+}
+

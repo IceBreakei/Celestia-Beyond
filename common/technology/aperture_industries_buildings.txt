@@ -1,0 +1,112 @@
+tech_aperture_alloy_1 = {
+	area = engineering
+	cost = @dfn_k2cost1
+	tier = 3
+	category = { industry }
+	prerequisites = { "tech_basic_industry" }
+	weight = 2 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_aperture
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_tasa
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+		modifier = {
+			factor = 5
+			has_civic = civic_core
+		}
+	}
+}
+
+tech_aperture_alloy_2 = {
+	area = engineering
+	cost = @dfn_k2cost2
+	tier = 4
+	category = { industry }
+	prerequisites = { "tech_basic_industry" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_aperture
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_tasa
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+		modifier = {
+			factor = 5
+			has_civic = civic_core
+		}
+		#dev
+		modifier = {
+			factor = 999
+			has_origin = origin_divine_federation
+		}
+	}
+}
+
+tech_aperture_nanite_1 = {
+	area = engineering
+	cost = @dfn_k2cost3
+	tier = 4
+	category = { industry }
+	prerequisites = { "tech_basic_industry" }
+	weight = 10 # @tier5weight1
+	is_rare = yes
+	is_reverse_engineerable = yes
+	
+
+	potential = {
+		OR = {
+			has_civic = civic_aperture
+			has_origin = origin_divine_federation
+			has_civic = civic_core
+			has_authority = auth_divinity
+		}	
+	}
+
+	weight_modifier = {
+		modifier = {
+			factor = 2
+			has_civic = civic_tasa
+		}
+		modifier = {
+			factor = 2
+			has_civic = civic_epf
+		}
+		modifier = {
+			factor = 5
+			has_civic = civic_core
+		}
+	}
+}

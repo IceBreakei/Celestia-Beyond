@@ -1,0 +1,24 @@
+empire_init_add_technologies = {
+    events = {
+        dfn.1
+    }
+}
+
+# on_press_begin = {
+# 	events = {
+# 		limit = { has_origin = origin_divine_federation }
+# 		trigger_event = dfn_overseer.1
+# 	}
+# }
+
+# on_fleet_combat_joined_defender = {
+#     events = {
+#         dfn_emp.2
+#     }
+# }
+
+# on_fleet_combat_joined_attacker = {
+#     events = {
+#         dfn_emp.2
+#     }
+# }
